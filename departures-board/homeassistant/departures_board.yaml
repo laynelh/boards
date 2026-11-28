@@ -1,0 +1,133 @@
+# Family Departures Board - Home Assistant package
+#
+# Install: copy to <config>/packages/departures_board.yaml and enable packages in configuration.yaml:
+#   homeassistant:
+#     packages: !include_dir_named packages
+# Needs the MQTT integration (same broker as the Family Map) and iCloud3 for people's locations.
+#
+# Every row is plain text, 22 characters: NAME (7) + PLACE (11) + STATUS (4). Change the people, dogs and
+# countdown below - there is nothing to change on the board itself. Entity ids marked EDIT are examples.
+
+input_text:
+  departures_home_city:
+    name: Departures - home city
+    initial: PARK CITY
+    max: 10
+  departures_countdown_name:
+    name: Departures - countdown place
+    initial: CASHIERS
+    max: 12
+
+input_datetime:
+  departures_countdown_date:
+    name: Departures - countdown date
+    has_date: true
+    has_time: false
+
+input_boolean:
+  indigo_fed:
+    name: Indigo fed
+    icon: mdi:dog
+  abe_fed:
+    name: Abe fed
+    icon: mdi:dog
+
+input_select:
+  indigo_status:
+    name: Indigo status
+    options: [HOME, NAPPING, ON A WALK, AT DAYCARE, AT THE VET]
+  abe_status:
+    name: Abe status
+    options: [HOME, NAPPING, ON A WALK, AT DAYCARE, AT THE VET]
+
+template:
+  - sensor:
+      - name: Departures lines
+        unique_id: departures_lines
+        # the text lives in the `lines` attribute (states are limited to 255 characters)
+        state: "ok"
+        attributes:
+          lines: >-
+            {%- set people = [
+                  ('LAYNE', 'device_tracker.layne_iphone'),
+                  ('ADAM',  'device_tracker.adam_iphone'),
+                  ('PAT',   'device_tracker.pat_iphone'),
+                  ('LUCY',  'device_tracker.lucy_iphone'),
+                ] -%}
+            {%- set home_city = states('input_text.departures_home_city') | upper -%}
+            {%- set out = namespace(rows=[]) -%}
+            {%- for name, ent in people -%}
+              {%- set st = states(ent) -%}
+              {%- if st == 'home' -%}
+                {%- set place, status = home_city, 'HOME' -%}
+              {%- elif st in ['not_home', 'unknown', 'unavailable'] -%}
+                {%- set place = (state_attr(ent, 'location_name') or state_attr(ent, 'city') or 'AWAY') | upper -%}
+                {%- set status = 'AWAY' -%}
+              {%- else -%}
+                {%- set place, status = st | replace('_', ' ') | upper, '' -%}
+              {%- endif -%}
+              {%- set out.rows = out.rows + ['%-7s%-11s%4s' | format(name, place[:10], status[:4])] -%}
+            {%- endfor -%}
+            {%- for name, sel, fed in [('INDIGO', 'input_select.indigo_status', 'input_boolean.indigo_fed'),
+                                       ('ABE', 'input_select.abe_status', 'input_boolean.abe_fed')] -%}
+              {%- set out.rows = out.rows + ['%-7s%-11s%4s' | format(name, states(sel)[:10], 'FED' if is_state(fed, 'on') else '')] -%}
+            {%- endfor -%}
+            {%- set d = states('input_datetime.departures_countdown_date') -%}
+            {%- if d not in ['unknown', 'unavailable', ''] -%}
+              {%- set days = ((as_datetime(d) | as_local) - today_at()).days -%}
+              {%- set where = states('input_text.departures_countdown_name') | upper -%}
+              {%- set out.rows = out.rows + [(where ~ ' IN ' ~ days ~ (' DAY' if days == 1 else ' DAYS')) if days > 0 else (where ~ ' TODAY!')] -%}
+            {%- else -%}
+              {%- set out.rows = out.rows + [''] -%}
+            {%- endif -%}
+            {{ out.rows }}
+
+automation:
+  - id: departures_publish
+    alias: Departures board - publish rows
+    mode: queued
+    trigger:
+      - platform: state
+        entity_id: sensor.departures_lines
+        attribute: lines
+      - platform: homeassistant
+        event: start
+      - platform: time
+        at: "00:00:05"   # countdown rolls over
+    action:
+      - service: mqtt.publish
+        data:
+          topic: departures/board/set
+          retain: true
+          payload: >-
+            {{ {'lines': state_attr('sensor.departures_lines', 'lines'),
+                'row_colors': ['#ff6048', '#ffaa28', '#78e6a0', '#5ab4ff', '#a078ff', '#ffe2be', '#ffd27a']} | to_json }}
+
+  - id: departures_button_a
+    alias: Departures board - button A (Indigo fed)
+    trigger:
+      - platform: mqtt
+        topic: departures/button/A
+        payload: press
+    action:
+      - service: input_boolean.toggle
+        target: {entity_id: input_boolean.indigo_fed}
+
+  - id: departures_button_b
+    alias: Departures board - button B (Abe fed)
+    trigger:
+      - platform: mqtt
+        topic: departures/button/B
+        payload: press
+    action:
+      - service: input_boolean.toggle
+        target: {entity_id: input_boolean.abe_fed}
+
+  - id: departures_clear_fed
+    alias: Departures board - clear FED at mealtimes
+    trigger:
+      - platform: time
+        at: ["06:30:00", "16:30:00"]   # EDIT: just before the dogs' mealtimes
+    action:
+      - service: input_boolean.turn_off
+        target: {entity_id: [input_boolean.indigo_fed, input_boolean.abe_fed]}

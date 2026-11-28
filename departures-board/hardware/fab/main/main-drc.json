@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-28T23:29:10+0000",
+    "date": "2026-11-28T23:38:01+0000",
     "kicad_version": "8.0.9",
     "schematic_parity": [],
     "source": "main.kicad_pcb",
@@ -15,7 +15,7 @@
                         "x": 65.25,
                         "y": 148.355
                     },
-                    "uuid": "309c09ac-9bc5-48a3-b603-e5d4ed4a80bb"
+                    "uuid": "934df447-d096-41eb-ab20-077f6c793b9b"
                 },
                 {
                     "description": "PTH pad S1 [GND] of J1",
@@ -23,7 +23,7 @@
                         "x": 66.32,
                         "y": 149.27
                     },
-                    "uuid": "c1914158-7197-4f5d-9945-6c0bb4814f8c"
+                    "uuid": "e6e58921-e6fd-48ac-9e19-bb1114d98af4"
                 }
             ],
             "severity": "error",
@@ -33,12 +33,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad B12 [GND] of J1 on F.Cu",
+                    "description": "Pad A1 [GND] of J1 on F.Cu",
                     "pos": {
                         "x": 58.75,
                         "y": 148.355
                     },
-                    "uuid": "a2e5dac6-ec7b-4f42-b5a5-7a6d7569bf41"
+                    "uuid": "bd36c048-3476-4ebd-8880-77f7ba988b9b"
                 },
                 {
                     "description": "PTH pad S1 [GND] of J1",
@@ -46,7 +46,7 @@
                         "x": 57.68,
                         "y": 149.27
                     },
-                    "uuid": "3a697799-8b80-4274-b7eb-ef94e341e8c3"
+                    "uuid": "f1a261df-8ca1-4306-9f29-cc20e47b4e4b"
                 }
             ],
             "severity": "error",
@@ -61,7 +61,7 @@
                         "x": 126.5625,
                         "y": 133.25
                     },
-                    "uuid": "74b2677c-1597-4b0d-b96e-ccab996cb493"
+                    "uuid": "1d0cf748-7416-41ec-8d56-76c779f16fd3"
                 },
                 {
                     "description": "Pad 17 [GND] of U3 on F.Cu",
@@ -69,7 +69,7 @@
                         "x": 128.0,
                         "y": 133.0
                     },
-                    "uuid": "9041701d-f4a9-497f-9aed-eb2b5256686e"
+                    "uuid": "e2b0996a-b68a-4003-8585-81f94e396259"
                 }
             ],
             "severity": "error",
@@ -84,7 +84,7 @@
                         "x": 128.0,
                         "y": 133.0
                     },
-                    "uuid": "9041701d-f4a9-497f-9aed-eb2b5256686e"
+                    "uuid": "e2b0996a-b68a-4003-8585-81f94e396259"
                 },
                 {
                     "description": "Pad 15 [GND] of U3 on F.Cu",
@@ -92,7 +92,7 @@
                         "x": 127.75,
                         "y": 131.5625
                     },
-                    "uuid": "68276709-9289-4f9c-b691-f173ab60a8ea"
+                    "uuid": "e39d80ca-e12e-4f51-9db4-3107d58a3fd7"
                 }
             ],
             "severity": "error",
@@ -107,7 +107,7 @@
                         "x": 129.4375,
                         "y": 132.75
                     },
-                    "uuid": "0898ec59-7534-49ea-959f-a6c7748c793f"
+                    "uuid": "9a53ce97-33ed-4aeb-8f0c-ce9c4041cf1b"
                 },
                 {
                     "description": "Pad 17 [GND] of U3 on F.Cu",
@@ -115,7 +115,7 @@
                         "x": 128.0,
                         "y": 133.0
                     },
-                    "uuid": "9041701d-f4a9-497f-9aed-eb2b5256686e"
+                    "uuid": "e2b0996a-b68a-4003-8585-81f94e396259"
                 }
             ],
             "severity": "error",
@@ -130,7 +130,7 @@
                         "x": 5.085,
                         "y": 38.858
                     },
-                    "uuid": "95492c57-208d-4bd8-ace1-9c279d66e69f"
+                    "uuid": "e7e6c86b-5f25-45fc-a201-079918597b30"
                 },
                 {
                     "description": "Pad 2 [GND] of C24 on F.Cu",
@@ -138,7 +138,7 @@
                         "x": 6.48,
                         "y": 40.358
                     },
-                    "uuid": "e2cc8adc-2602-4929-9902-fac301854596"
+                    "uuid": "437491ba-b03a-4a77-aded-473fc55316a8"
                 }
             ],
             "severity": "error",
@@ -153,7 +153,7 @@
                         "x": 6.48,
                         "y": 95.846
                     },
-                    "uuid": "bc552a04-1dd1-4dd4-b99f-80693420cd87"
+                    "uuid": "e0d37d68-50ca-4206-876d-109b8c0251e2"
                 },
                 {
                     "description": "Pad 2 [GND] of LED6 on F.Cu",
@@ -161,7 +161,7 @@
                         "x": 5.085,
                         "y": 94.346
                     },
-                    "uuid": "18d78d72-2dd8-46c9-913b-1030e4eb373e"
+                    "uuid": "7c8b86e6-f870-482b-9878-2d69cb5b41d3"
                 }
             ],
             "severity": "error",
@@ -176,7 +176,7 @@
                         "x": 6.48,
                         "y": 68.102
                     },
-                    "uuid": "0bc07be7-40a9-4476-9c78-7f2fd870a6d3"
+                    "uuid": "88ca64c1-6705-4558-ae01-9589180a494d"
                 },
                 {
                     "description": "Pad 2 [GND] of LED4 on F.Cu",
@@ -184,7 +184,7 @@
                         "x": 5.085,
                         "y": 66.602
                     },
-                    "uuid": "1b79a9f0-d3f2-4110-ae88-5df59a950892"
+                    "uuid": "cecc8fe6-d14b-4ee1-975f-db22323d1fde"
                 }
             ],
             "severity": "error",
@@ -199,7 +199,7 @@
                         "x": 5.085,
                         "y": 80.474
                     },
-                    "uuid": "c31bd704-bcbe-4867-807e-d9643bcb1eef"
+                    "uuid": "a9b34452-047f-4488-b891-c63217b2c7b4"
                 },
                 {
                     "description": "Pad 2 [GND] of C27 on F.Cu",
@@ -207,7 +207,7 @@
                         "x": 6.48,
                         "y": 81.974
                     },
-                    "uuid": "6d8ffc2c-975a-4739-9bef-55712850dd8b"
+                    "uuid": "9156d347-e436-4a05-8fcc-5cb9a4fd0d5c"
                 }
             ],
             "severity": "error",
@@ -222,7 +222,7 @@
                         "x": 5.085,
                         "y": 24.986
                     },
-                    "uuid": "ed3e10b9-b05e-408a-9b29-34dd921f0410"
+                    "uuid": "1dce1d82-797b-499e-9acb-308f09c1ff89"
                 },
                 {
                     "description": "Pad 2 [GND] of C23 on F.Cu",
@@ -230,7 +230,7 @@
                         "x": 6.48,
                         "y": 26.486
                     },
-                    "uuid": "628e3836-9753-4679-935e-6987fd7e257d"
+                    "uuid": "006c8c3e-7d4b-4bfa-9288-0313739a100a"
                 }
             ],
             "severity": "error",
@@ -245,7 +245,7 @@
                         "x": 5.085,
                         "y": 52.73
                     },
-                    "uuid": "948694a4-7d86-409a-91e9-0bc202afbcac"
+                    "uuid": "d2bd37fb-60c1-4ec1-916f-7ba217a21947"
                 },
                 {
                     "description": "Pad 2 [GND] of C25 on F.Cu",
@@ -253,7 +253,7 @@
                         "x": 6.48,
                         "y": 54.23
                     },
-                    "uuid": "4888a89d-f0a7-4b1c-ac8e-28da19b2efed"
+                    "uuid": "7f1b6388-3b9f-4b58-9324-1dc6d4fbdb45"
                 }
             ],
             "severity": "error",
@@ -268,7 +268,7 @@
                         "x": 6.48,
                         "y": 109.718
                     },
-                    "uuid": "42a3ad92-2a9c-410a-8b23-4dd97e5b0294"
+                    "uuid": "bbba76bd-66c7-4551-bd38-97ea7859ea23"
                 },
                 {
                     "description": "Pad 2 [GND] of LED7 on F.Cu",
@@ -276,7 +276,7 @@
                         "x": 5.085,
                         "y": 108.218
                     },
-                    "uuid": "008421f2-fbb5-4f79-9480-274b7841a5b2"
+                    "uuid": "12ba7ae3-b573-4bcc-b248-4ec542bc4302"
                 }
             ],
             "severity": "error",
@@ -291,7 +291,7 @@
                         "x": 92.2,
                         "y": 136.225
                     },
-                    "uuid": "48031c70-7912-49c2-9f39-d442588abf7a"
+                    "uuid": "d7ddf237-e9d9-4f27-96df-86c43264087f"
                 },
                 {
                     "description": "Pad 2 [GND] of C11 on F.Cu",
@@ -299,7 +299,7 @@
                         "x": 94.3,
                         "y": 136.225
                     },
-                    "uuid": "d27d2eaa-8d7f-434d-8a3d-140061c9c259"
+                    "uuid": "a912beed-9451-4485-8d7f-cdc8ccb3bc26"
                 }
             ],
             "severity": "error",
@@ -314,7 +314,7 @@
                         "x": 98.5,
                         "y": 136.225
                     },
-                    "uuid": "2a9bc548-1281-4307-a072-236dc30ec32e"
+                    "uuid": "66c2a68b-bc14-43aa-a8cf-afbe9fedae05"
                 },
                 {
                     "description": "Pad 2 [GND] of C12 on F.Cu",
@@ -322,7 +322,7 @@
                         "x": 96.4,
                         "y": 136.225
                     },
-                    "uuid": "0870d90c-64d9-4776-99ed-f911e81d930d"
+                    "uuid": "c8c7c655-c189-4be1-acda-880e8569b678"
                 }
             ],
             "severity": "error",
@@ -337,7 +337,7 @@
                         "x": 94.3,
                         "y": 136.225
                     },
-                    "uuid": "d27d2eaa-8d7f-434d-8a3d-140061c9c259"
+                    "uuid": "a912beed-9451-4485-8d7f-cdc8ccb3bc26"
                 },
                 {
                     "description": "Pad 2 [GND] of C12 on F.Cu",
@@ -345,7 +345,7 @@
                         "x": 96.4,
                         "y": 136.225
                     },
-                    "uuid": "0870d90c-64d9-4776-99ed-f911e81d930d"
+                    "uuid": "c8c7c655-c189-4be1-acda-880e8569b678"
                 }
             ],
             "severity": "error",
@@ -360,7 +360,7 @@
                         "x": 104.8,
                         "y": 136.225
                     },
-                    "uuid": "094f43c7-7946-4213-a6db-d0a6a37c32d3"
+                    "uuid": "d79ff9b5-cd05-4018-8867-2297a4378cb3"
                 },
                 {
                     "description": "Pad 2 [GND] of C15 on F.Cu",
@@ -368,7 +368,7 @@
                         "x": 102.7,
                         "y": 136.225
                     },
-                    "uuid": "1c3a36ee-108d-40fa-a30f-f3efefca7201"
+                    "uuid": "ef7a687e-6733-4697-815f-a2c3f64456cf"
                 }
             ],
             "severity": "error",
@@ -383,7 +383,7 @@
                         "x": 98.5,
                         "y": 136.225
                     },
-                    "uuid": "2a9bc548-1281-4307-a072-236dc30ec32e"
+                    "uuid": "66c2a68b-bc14-43aa-a8cf-afbe9fedae05"
                 },
                 {
                     "description": "Pad 2 [GND] of C14 on F.Cu",
@@ -391,7 +391,7 @@
                         "x": 100.6,
                         "y": 136.225
                     },
-                    "uuid": "d68fd120-ecb9-457a-bc72-3adc7404d1a5"
+                    "uuid": "08ed9ce1-9499-4aef-82b4-4e275c1e7e96"
                 }
             ],
             "severity": "error",
@@ -406,7 +406,7 @@
                         "x": 100.6,
                         "y": 136.225
                     },
-                    "uuid": "d68fd120-ecb9-457a-bc72-3adc7404d1a5"
+                    "uuid": "08ed9ce1-9499-4aef-82b4-4e275c1e7e96"
                 },
                 {
                     "description": "Pad 2 [GND] of C15 on F.Cu",
@@ -414,7 +414,7 @@
                         "x": 102.7,
                         "y": 136.225
                     },
-                    "uuid": "1c3a36ee-108d-40fa-a30f-f3efefca7201"
+                    "uuid": "ef7a687e-6733-4697-815f-a2c3f64456cf"
                 }
             ],
             "severity": "error",
@@ -429,7 +429,7 @@
                         "x": 90.1,
                         "y": 136.225
                     },
-                    "uuid": "1136a071-4c48-4302-b0bb-5d528d5eaa1f"
+                    "uuid": "2b5e8b2d-b1d1-4124-a2d0-65d7d8d7e5d3"
                 },
                 {
                     "description": "Pad 2 [GND] of C10 on F.Cu",
@@ -437,7 +437,7 @@
                         "x": 92.2,
                         "y": 136.225
                     },
-                    "uuid": "48031c70-7912-49c2-9f39-d442588abf7a"
+                    "uuid": "d7ddf237-e9d9-4f27-96df-86c43264087f"
                 }
             ],
             "severity": "error",
@@ -452,7 +452,7 @@
                         "x": 90.1,
                         "y": 136.225
                     },
-                    "uuid": "1136a071-4c48-4302-b0bb-5d528d5eaa1f"
+                    "uuid": "2b5e8b2d-b1d1-4124-a2d0-65d7d8d7e5d3"
                 },
                 {
                     "description": "Pad 2 [GND] of C8 on F.Cu",
@@ -460,7 +460,7 @@
                         "x": 88.0,
                         "y": 136.225
                     },
-                    "uuid": "4ad7e862-5ea3-4f87-a7c7-ba947f6be06e"
+                    "uuid": "cc9bad46-6a9e-48b8-80db-0a976ead3d64"
                 }
             ],
             "severity": "error",
@@ -475,7 +475,7 @@
                         "x": 155.0,
                         "y": 142.225
                     },
-                    "uuid": "4a53a169-55d1-415d-af39-e766e7e36333"
+                    "uuid": "60e17a2e-bfbf-497b-b9ed-0fe8067e48d6"
                 },
                 {
                     "description": "Pad 2 [GND] of C6 on F.Cu",
@@ -483,7 +483,7 @@
                         "x": 157.5,
                         "y": 142.52
                     },
-                    "uuid": "b77b0824-7483-4689-a197-c46d1452654b"
+                    "uuid": "e8d17632-1aba-4656-9eb6-3b949525cc91"
                 }
             ],
             "severity": "error",
@@ -498,7 +498,7 @@
                         "x": 104.8,
                         "y": 136.225
                     },
-                    "uuid": "094f43c7-7946-4213-a6db-d0a6a37c32d3"
+                    "uuid": "d79ff9b5-cd05-4018-8867-2297a4378cb3"
                 },
                 {
                     "description": "Pad 2 [GND] of C17 on F.Cu",
@@ -506,7 +506,7 @@
                         "x": 107.3,
                         "y": 136.52
                     },
-                    "uuid": "fc621140-1aa6-49f6-8ed3-5bfcfcb48983"
+                    "uuid": "110a1154-3fcc-4419-b7fb-7594451895cf"
                 }
             ],
             "severity": "error",
@@ -521,7 +521,7 @@
                         "x": 74.85,
                         "y": 137.7
                     },
-                    "uuid": "33e26e67-1a56-43da-b555-9d90589b37ed"
+                    "uuid": "4248708c-2d95-4126-9869-66f2b928e3db"
                 },
                 {
                     "description": "Pad 2 [GND] of C2 on F.Cu",
@@ -529,7 +529,7 @@
                         "x": 72.0,
                         "y": 138.55
                     },
-                    "uuid": "0f322038-00a3-48a3-bb62-79cb67ab8574"
+                    "uuid": "af8eec71-d902-4446-9f94-e155fbc77614"
                 }
             ],
             "severity": "error",
@@ -544,7 +544,7 @@
                         "x": 72.0,
                         "y": 138.55
                     },
-                    "uuid": "0f322038-00a3-48a3-bb62-79cb67ab8574"
+                    "uuid": "af8eec71-d902-4446-9f94-e155fbc77614"
                 },
                 {
                     "description": "Pad 2 [GND] of C1 on F.Cu",
@@ -552,7 +552,7 @@
                         "x": 69.0,
                         "y": 138.55
                     },
-                    "uuid": "df3da116-6fe2-4dca-ad4f-663f9c80de25"
+                    "uuid": "2af4a407-df12-4f28-af06-579cf7824040"
                 }
             ],
             "severity": "error",
@@ -567,7 +567,7 @@
                         "x": 126.48,
                         "y": 136.4
                     },
-                    "uuid": "90660bde-b4ec-4ad8-a2cc-e411437fbce1"
+                    "uuid": "29101ab4-adba-4f0d-8274-7e68f17a1cc0"
                 },
                 {
                     "description": "Pad 3 [GND] of U3 on F.Cu",
@@ -575,7 +575,7 @@
                         "x": 126.5625,
                         "y": 133.25
                     },
-                    "uuid": "74b2677c-1597-4b0d-b96e-ccab996cb493"
+                    "uuid": "1d0cf748-7416-41ec-8d56-76c779f16fd3"
                 }
             ],
             "severity": "error",
@@ -590,7 +590,7 @@
                         "x": 65.25,
                         "y": 148.355
                     },
-                    "uuid": "309c09ac-9bc5-48a3-b603-e5d4ed4a80bb"
+                    "uuid": "934df447-d096-41eb-ab20-077f6c793b9b"
                 },
                 {
                     "description": "Pad 2 [GND] of R2 on F.Cu",
@@ -598,7 +598,7 @@
                         "x": 66.5,
                         "y": 145.09
                     },
-                    "uuid": "554a54a9-c2e4-4a1c-9317-a40cc9d2714d"
+                    "uuid": "f1b31570-af62-4c50-943f-1a4df70afcee"
                 }
             ],
             "severity": "error",
@@ -613,15 +613,15 @@
                         "x": 57.5,
                         "y": 145.09
                     },
-                    "uuid": "84de9984-ee77-47f0-9e3f-051081776a00"
+                    "uuid": "4c834d50-45c9-4d67-afe9-ea7992837ca2"
                 },
                 {
-                    "description": "Pad B12 [GND] of J1 on F.Cu",
+                    "description": "Pad A1 [GND] of J1 on F.Cu",
                     "pos": {
                         "x": 58.75,
                         "y": 148.355
                     },
-                    "uuid": "a2e5dac6-ec7b-4f42-b5a5-7a6d7569bf41"
+                    "uuid": "bd36c048-3476-4ebd-8880-77f7ba988b9b"
                 }
             ],
             "severity": "error",
@@ -636,7 +636,7 @@
                         "x": 60.8625,
                         "y": 143.0
                     },
-                    "uuid": "fef11514-17dd-4e61-8184-384257c49b34"
+                    "uuid": "f7c3a5b8-b650-45b9-8400-db08fe28c9b4"
                 },
                 {
                     "description": "Pad 2 [GND] of R1 on F.Cu",
@@ -644,7 +644,7 @@
                         "x": 57.5,
                         "y": 145.09
                     },
-                    "uuid": "84de9984-ee77-47f0-9e3f-051081776a00"
+                    "uuid": "4c834d50-45c9-4d67-afe9-ea7992837ca2"
                 }
             ],
             "severity": "error",
@@ -659,7 +659,7 @@
                         "x": 57.68,
                         "y": 153.45
                     },
-                    "uuid": "cdea65e8-a6ad-4193-8563-d9e1e1d65dd2"
+                    "uuid": "5df11a4f-05e8-4917-9355-ca45725d4b86"
                 },
                 {
                     "description": "PTH pad S1 [GND] of J1",
@@ -667,7 +667,7 @@
                         "x": 57.68,
                         "y": 149.27
                     },
-                    "uuid": "3a697799-8b80-4274-b7eb-ef94e341e8c3"
+                    "uuid": "f1a261df-8ca1-4306-9f29-cc20e47b4e4b"
                 }
             ],
             "severity": "error",
@@ -682,7 +682,7 @@
                         "x": 66.32,
                         "y": 149.27
                     },
-                    "uuid": "c1914158-7197-4f5d-9945-6c0bb4814f8c"
+                    "uuid": "e6e58921-e6fd-48ac-9e19-bb1114d98af4"
                 },
                 {
                     "description": "PTH pad S1 [GND] of J1",
@@ -690,7 +690,7 @@
                         "x": 66.32,
                         "y": 153.45
                     },
-                    "uuid": "c18f02fe-7e81-4e0c-bd7a-0f1080ef5161"
+                    "uuid": "d16f8b05-c3f3-4c53-b48a-9c3db75a5c59"
                 }
             ],
             "severity": "error",
@@ -705,7 +705,7 @@
                         "x": 127.75,
                         "y": 131.5625
                     },
-                    "uuid": "68276709-9289-4f9c-b691-f173ab60a8ea"
+                    "uuid": "e39d80ca-e12e-4f51-9db4-3107d58a3fd7"
                 },
                 {
                     "description": "Pad 2 [GND] of C19 on F.Cu",
@@ -713,7 +713,7 @@
                         "x": 124.0,
                         "y": 129.225
                     },
-                    "uuid": "ca14f3a4-a7ab-4e7d-9a51-800160adcb16"
+                    "uuid": "b7b433f9-b936-43ef-b389-e0225bc3c881"
                 }
             ],
             "severity": "error",
@@ -728,7 +728,7 @@
                         "x": 99.35,
                         "y": 128.15
                     },
-                    "uuid": "0bcd35ac-36e8-40f1-be10-ae13bf893172"
+                    "uuid": "c9915ac6-b674-44f7-995c-c3c611c3c0dd"
                 },
                 {
                     "description": "Pad 8 [GND] of J2 on F.Cu",
@@ -736,7 +736,7 @@
                         "x": 94.85,
                         "y": 128.15
                     },
-                    "uuid": "eba21fda-7460-41f9-8a79-02f816cd3d76"
+                    "uuid": "834da193-50d5-44bf-85b1-dc742c64f58b"
                 }
             ],
             "severity": "error",
@@ -751,7 +751,7 @@
                         "x": 76.95,
                         "y": 145.4
                     },
-                    "uuid": "cd618ddb-2a78-45fe-9d88-22baee09c953"
+                    "uuid": "db5749d4-4272-4dfb-a341-fc1315cb63a0"
                 },
                 {
                     "description": "Pad 2 [GND] of C4 on F.Cu",
@@ -759,7 +759,7 @@
                         "x": 81.45,
                         "y": 145.4
                     },
-                    "uuid": "da0653cb-0838-4d7b-a380-e87a2aa365e4"
+                    "uuid": "34721f7c-ed9f-4933-8b4d-6ac24633ed7e"
                 }
             ],
             "severity": "error",
@@ -774,7 +774,7 @@
                         "x": 87.35,
                         "y": 141.0
                     },
-                    "uuid": "abe308bd-8071-45c2-8fae-6f4c189e6fcf"
+                    "uuid": "e9883508-4237-42d7-a7c0-1491d27e4b33"
                 },
                 {
                     "description": "Pad 2 [GND] of C8 on F.Cu",
@@ -782,7 +782,7 @@
                         "x": 88.0,
                         "y": 136.225
                     },
-                    "uuid": "4ad7e862-5ea3-4f87-a7c7-ba947f6be06e"
+                    "uuid": "cc9bad46-6a9e-48b8-80db-0a976ead3d64"
                 }
             ],
             "severity": "error",
@@ -797,7 +797,7 @@
                         "x": 104.8,
                         "y": 136.225
                     },
-                    "uuid": "094f43c7-7946-4213-a6db-d0a6a37c32d3"
+                    "uuid": "d79ff9b5-cd05-4018-8867-2297a4378cb3"
                 },
                 {
                     "description": "Pad MP [GND] of J2 on F.Cu",
@@ -805,7 +805,7 @@
                         "x": 104.75,
                         "y": 131.4
                     },
-                    "uuid": "8960600a-d7b2-4610-9ba2-fff262c26573"
+                    "uuid": "82f696d5-17bb-4cad-899c-90b2f222608a"
                 }
             ],
             "severity": "error",
@@ -820,7 +820,7 @@
                         "x": 90.1,
                         "y": 136.225
                     },
-                    "uuid": "1136a071-4c48-4302-b0bb-5d528d5eaa1f"
+                    "uuid": "2b5e8b2d-b1d1-4124-a2d0-65d7d8d7e5d3"
                 },
                 {
                     "description": "Pad MP [GND] of J2 on F.Cu",
@@ -828,7 +828,7 @@
                         "x": 89.45,
                         "y": 131.4
                     },
-                    "uuid": "7bc316c5-22e5-4c52-8bad-4370e955a82f"
+                    "uuid": "c3222dcd-b9d2-4455-95fd-e7dab431f8da"
                 }
             ],
             "severity": "error",
@@ -843,7 +843,7 @@
                         "x": 109.01,
                         "y": 144.6
                     },
-                    "uuid": "e1ec522f-55bb-4c3f-a596-f561ba7cd6c0"
+                    "uuid": "756c2f2d-f591-452d-b8be-eb12bb2feb0a"
                 },
                 {
                     "description": "Pad 2 [GND] of R6 on F.Cu",
@@ -851,7 +851,7 @@
                         "x": 112.0,
                         "y": 140.175
                     },
-                    "uuid": "47d97676-9969-47d2-9a35-98c44853656f"
+                    "uuid": "82582576-1b12-4cb4-96c7-512dfae07fbc"
                 }
             ],
             "severity": "error",
@@ -866,7 +866,7 @@
                         "x": 112.0,
                         "y": 140.175
                     },
-                    "uuid": "47d97676-9969-47d2-9a35-98c44853656f"
+                    "uuid": "82582576-1b12-4cb4-96c7-512dfae07fbc"
                 },
                 {
                     "description": "Pad 2 [GND] of C17 on F.Cu",
@@ -874,7 +874,7 @@
                         "x": 107.3,
                         "y": 136.52
                     },
-                    "uuid": "fc621140-1aa6-49f6-8ed3-5bfcfcb48983"
+                    "uuid": "110a1154-3fcc-4419-b7fb-7594451895cf"
                 }
             ],
             "severity": "error",
@@ -889,7 +889,7 @@
                         "x": 161.1,
                         "y": 151.0
                     },
-                    "uuid": "50e886f0-a834-42e0-8f36-6739377e3f03"
+                    "uuid": "9acd92e7-96ef-486b-a7a5-afc992422572"
                 },
                 {
                     "description": "Pad 2 [GND] of TP2 on B.Cu",
@@ -897,7 +897,7 @@
                         "x": 167.1,
                         "y": 151.0
                     },
-                    "uuid": "84f5ed54-88b6-4534-8094-4d54e52402e8"
+                    "uuid": "f383386a-dce7-4d86-bb5c-f01c6886eef3"
                 }
             ],
             "severity": "error",
@@ -912,7 +912,7 @@
                         "x": 60.8625,
                         "y": 143.0
                     },
-                    "uuid": "fef11514-17dd-4e61-8184-384257c49b34"
+                    "uuid": "f7c3a5b8-b650-45b9-8400-db08fe28c9b4"
                 },
                 {
                     "description": "Pad 2 [GND] of R2 on F.Cu",
@@ -920,7 +920,7 @@
                         "x": 66.5,
                         "y": 145.09
                     },
-                    "uuid": "554a54a9-c2e4-4a1c-9317-a40cc9d2714d"
+                    "uuid": "f1b31570-af62-4c50-943f-1a4df70afcee"
                 }
             ],
             "severity": "error",
@@ -935,7 +935,7 @@
                         "x": 89.45,
                         "y": 131.4
                     },
-                    "uuid": "7bc316c5-22e5-4c52-8bad-4370e955a82f"
+                    "uuid": "c3222dcd-b9d2-4455-95fd-e7dab431f8da"
                 },
                 {
                     "description": "Pad 8 [GND] of J2 on F.Cu",
@@ -943,7 +943,7 @@
                         "x": 94.85,
                         "y": 128.15
                     },
-                    "uuid": "eba21fda-7460-41f9-8a79-02f816cd3d76"
+                    "uuid": "834da193-50d5-44bf-85b1-dc742c64f58b"
                 }
             ],
             "severity": "error",
@@ -958,7 +958,7 @@
                         "x": 69.0,
                         "y": 138.55
                     },
-                    "uuid": "df3da116-6fe2-4dca-ad4f-663f9c80de25"
+                    "uuid": "2af4a407-df12-4f28-af06-579cf7824040"
                 },
                 {
                     "description": "Pad 2 [GND] of R2 on F.Cu",
@@ -966,7 +966,7 @@
                         "x": 66.5,
                         "y": 145.09
                     },
-                    "uuid": "554a54a9-c2e4-4a1c-9317-a40cc9d2714d"
+                    "uuid": "f1b31570-af62-4c50-943f-1a4df70afcee"
                 }
             ],
             "severity": "error",
@@ -981,7 +981,7 @@
                         "x": 87.35,
                         "y": 141.0
                     },
-                    "uuid": "abe308bd-8071-45c2-8fae-6f4c189e6fcf"
+                    "uuid": "e9883508-4237-42d7-a7c0-1491d27e4b33"
                 },
                 {
                     "description": "Pad 2 [GND] of C4 on F.Cu",
@@ -989,7 +989,7 @@
                         "x": 81.45,
                         "y": 145.4
                     },
-                    "uuid": "da0653cb-0838-4d7b-a380-e87a2aa365e4"
+                    "uuid": "34721f7c-ed9f-4933-8b4d-6ac24633ed7e"
                 }
             ],
             "severity": "error",
@@ -1004,7 +1004,7 @@
                         "x": 41.0,
                         "y": 140.5
                     },
-                    "uuid": "bf1a694a-a710-434a-aea0-3eb3c4a0c3ad"
+                    "uuid": "32e28630-1ac6-4ba4-b1f7-a4c33ac840b9"
                 },
                 {
                     "description": "Pad 2 [GND] of R8 on F.Cu",
@@ -1012,7 +1012,7 @@
                         "x": 48.51,
                         "y": 139.5
                     },
-                    "uuid": "ad216a49-6b4b-47d9-ad9f-58586886a962"
+                    "uuid": "645f2944-cd6b-4f41-87f0-57735b383385"
                 }
             ],
             "severity": "error",
@@ -1027,7 +1027,7 @@
                         "x": 74.85,
                         "y": 137.7
                     },
-                    "uuid": "33e26e67-1a56-43da-b555-9d90589b37ed"
+                    "uuid": "4248708c-2d95-4126-9869-66f2b928e3db"
                 },
                 {
                     "description": "Pad 2 [GND] of C3 on F.Cu",
@@ -1035,7 +1035,7 @@
                         "x": 76.95,
                         "y": 145.4
                     },
-                    "uuid": "cd618ddb-2a78-45fe-9d88-22baee09c953"
+                    "uuid": "db5749d4-4272-4dfb-a341-fc1315cb63a0"
                 }
             ],
             "severity": "error",
@@ -1050,7 +1050,7 @@
                         "x": 171.69,
                         "y": 134.8
                     },
-                    "uuid": "d928aea2-a7f9-4d90-81b6-36452d5c8e67"
+                    "uuid": "ead40ae3-12f7-4091-8109-46bd6238de51"
                 },
                 {
                     "description": "Pad 1 [GND] of U1 on F.Cu",
@@ -1058,7 +1058,7 @@
                         "x": 178.01,
                         "y": 128.25
                     },
-                    "uuid": "e53d2ba9-0ac6-4bd6-9d6d-177af0451c1f"
+                    "uuid": "03db5173-cd50-4d3a-84f8-20455d84112c"
                 }
             ],
             "severity": "error",
@@ -1073,7 +1073,7 @@
                         "x": 157.5,
                         "y": 142.52
                     },
-                    "uuid": "b77b0824-7483-4689-a197-c46d1452654b"
+                    "uuid": "e8d17632-1aba-4656-9eb6-3b949525cc91"
                 },
                 {
                     "description": "Pad 2 [GND] of TP1 on B.Cu",
@@ -1081,7 +1081,7 @@
                         "x": 161.1,
                         "y": 151.0
                     },
-                    "uuid": "50e886f0-a834-42e0-8f36-6739377e3f03"
+                    "uuid": "9acd92e7-96ef-486b-a7a5-afc992422572"
                 }
             ],
             "severity": "error",
@@ -1096,7 +1096,7 @@
                         "x": 57.5,
                         "y": 145.09
                     },
-                    "uuid": "84de9984-ee77-47f0-9e3f-051081776a00"
+                    "uuid": "4c834d50-45c9-4d67-afe9-ea7992837ca2"
                 },
                 {
                     "description": "Pad 2 [GND] of R8 on F.Cu",
@@ -1104,7 +1104,7 @@
                         "x": 48.51,
                         "y": 139.5
                     },
-                    "uuid": "ad216a49-6b4b-47d9-ad9f-58586886a962"
+                    "uuid": "645f2944-cd6b-4f41-87f0-57735b383385"
                 }
             ],
             "severity": "error",
@@ -1119,7 +1119,7 @@
                         "x": 170.99,
                         "y": 136.9
                     },
-                    "uuid": "d93ad7b0-66a0-4938-94f7-d3599590d332"
+                    "uuid": "6aac252c-c81d-477d-94c3-77ed06e1ea3e"
                 },
                 {
                     "description": "Pad 40 [GND] of U1 on F.Cu",
@@ -1127,7 +1127,7 @@
                         "x": 178.01,
                         "y": 145.75
                     },
-                    "uuid": "8593b7c9-f9ca-4296-9078-79e53daa6a02"
+                    "uuid": "c8328bb2-6c27-492b-8a7a-cb1719b7bf46"
                 }
             ],
             "severity": "error",
@@ -1142,7 +1142,7 @@
                         "x": 157.5,
                         "y": 130.52
                     },
-                    "uuid": "fc3f3987-65c8-4cf8-b0ca-8ca1eca08506"
+                    "uuid": "75f59588-79b5-4c07-a893-d988e4b19c39"
                 },
                 {
                     "description": "Pad 2 [GND] of C5 on F.Cu",
@@ -1150,7 +1150,7 @@
                         "x": 155.0,
                         "y": 142.225
                     },
-                    "uuid": "4a53a169-55d1-415d-af39-e766e7e36333"
+                    "uuid": "60e17a2e-bfbf-497b-b9ed-0fe8067e48d6"
                 }
             ],
             "severity": "error",
@@ -1165,7 +1165,7 @@
                         "x": 167.1,
                         "y": 151.0
                     },
-                    "uuid": "84f5ed54-88b6-4534-8094-4d54e52402e8"
+                    "uuid": "f383386a-dce7-4d86-bb5c-f01c6886eef3"
                 },
                 {
                     "description": "Pad 40 [GND] of U1 on F.Cu",
@@ -1173,7 +1173,7 @@
                         "x": 178.01,
                         "y": 145.75
                     },
-                    "uuid": "8593b7c9-f9ca-4296-9078-79e53daa6a02"
+                    "uuid": "c8328bb2-6c27-492b-8a7a-cb1719b7bf46"
                 }
             ],
             "severity": "error",
@@ -1188,7 +1188,7 @@
                         "x": 6.48,
                         "y": 81.974
                     },
-                    "uuid": "6d8ffc2c-975a-4739-9bef-55712850dd8b"
+                    "uuid": "9156d347-e436-4a05-8fcc-5cb9a4fd0d5c"
                 },
                 {
                     "description": "Pad 2 [GND] of LED6 on F.Cu",
@@ -1196,7 +1196,7 @@
                         "x": 5.085,
                         "y": 94.346
                     },
-                    "uuid": "18d78d72-2dd8-46c9-913b-1030e4eb373e"
+                    "uuid": "7c8b86e6-f870-482b-9878-2d69cb5b41d3"
                 }
             ],
             "severity": "error",
@@ -1211,7 +1211,7 @@
                         "x": 6.48,
                         "y": 68.102
                     },
-                    "uuid": "0bc07be7-40a9-4476-9c78-7f2fd870a6d3"
+                    "uuid": "88ca64c1-6705-4558-ae01-9589180a494d"
                 },
                 {
                     "description": "Pad 2 [GND] of LED5 on F.Cu",
@@ -1219,7 +1219,7 @@
                         "x": 5.085,
                         "y": 80.474
                     },
-                    "uuid": "c31bd704-bcbe-4867-807e-d9643bcb1eef"
+                    "uuid": "a9b34452-047f-4488-b891-c63217b2c7b4"
                 }
             ],
             "severity": "error",
@@ -1234,7 +1234,7 @@
                         "x": 5.085,
                         "y": 108.218
                     },
-                    "uuid": "008421f2-fbb5-4f79-9480-274b7841a5b2"
+                    "uuid": "12ba7ae3-b573-4bcc-b248-4ec542bc4302"
                 },
                 {
                     "description": "Pad 2 [GND] of C28 on F.Cu",
@@ -1242,7 +1242,7 @@
                         "x": 6.48,
                         "y": 95.846
                     },
-                    "uuid": "bc552a04-1dd1-4dd4-b99f-80693420cd87"
+                    "uuid": "e0d37d68-50ca-4206-876d-109b8c0251e2"
                 }
             ],
             "severity": "error",
@@ -1257,7 +1257,7 @@
                         "x": 6.48,
                         "y": 54.23
                     },
-                    "uuid": "4888a89d-f0a7-4b1c-ac8e-28da19b2efed"
+                    "uuid": "7f1b6388-3b9f-4b58-9324-1dc6d4fbdb45"
                 },
                 {
                     "description": "Pad 2 [GND] of LED4 on F.Cu",
@@ -1265,7 +1265,7 @@
                         "x": 5.085,
                         "y": 66.602
                     },
-                    "uuid": "1b79a9f0-d3f2-4110-ae88-5df59a950892"
+                    "uuid": "cecc8fe6-d14b-4ee1-975f-db22323d1fde"
                 }
             ],
             "severity": "error",
@@ -1280,7 +1280,7 @@
                         "x": 5.085,
                         "y": 38.858
                     },
-                    "uuid": "95492c57-208d-4bd8-ace1-9c279d66e69f"
+                    "uuid": "e7e6c86b-5f25-45fc-a201-079918597b30"
                 },
                 {
                     "description": "Pad 2 [GND] of C23 on F.Cu",
@@ -1288,7 +1288,7 @@
                         "x": 6.48,
                         "y": 26.486
                     },
-                    "uuid": "628e3836-9753-4679-935e-6987fd7e257d"
+                    "uuid": "006c8c3e-7d4b-4bfa-9288-0313739a100a"
                 }
             ],
             "severity": "error",
@@ -1303,7 +1303,7 @@
                         "x": 6.48,
                         "y": 40.358
                     },
-                    "uuid": "e2cc8adc-2602-4929-9902-fac301854596"
+                    "uuid": "437491ba-b03a-4a77-aded-473fc55316a8"
                 },
                 {
                     "description": "Pad 2 [GND] of LED3 on F.Cu",
@@ -1311,7 +1311,7 @@
                         "x": 5.085,
                         "y": 52.73
                     },
-                    "uuid": "948694a4-7d86-409a-91e9-0bc202afbcac"
+                    "uuid": "d2bd37fb-60c1-4ec1-916f-7ba217a21947"
                 }
             ],
             "severity": "error",
@@ -1326,7 +1326,7 @@
                         "x": 34.48,
                         "y": 128.6
                     },
-                    "uuid": "1d2b436c-4637-4943-8363-43988d3e3f70"
+                    "uuid": "7d2e9827-7705-4467-8902-e29a4ccf413a"
                 },
                 {
                     "description": "Pad 2 [GND] of SW2 on F.Cu",
@@ -1334,7 +1334,7 @@
                         "x": 41.0,
                         "y": 140.5
                     },
-                    "uuid": "bf1a694a-a710-434a-aea0-3eb3c4a0c3ad"
+                    "uuid": "32e28630-1ac6-4ba4-b1f7-a4c33ac840b9"
                 }
             ],
             "severity": "error",
@@ -1349,7 +1349,7 @@
                         "x": 15.48,
                         "y": 128.6
                     },
-                    "uuid": "9c0de5b8-c457-4f81-89ef-9f7dbff72e12"
+                    "uuid": "2de6c816-8037-4628-acc4-5f306b415329"
                 },
                 {
                     "description": "Pad 2 [GND] of SW1 on F.Cu",
@@ -1357,7 +1357,7 @@
                         "x": 22.0,
                         "y": 140.5
                     },
-                    "uuid": "7d6516f3-f374-4fd3-9255-c8b2865ef319"
+                    "uuid": "b19f81ca-71ba-4e24-927f-fb9f20e3f4b6"
                 }
             ],
             "severity": "error",
@@ -1372,7 +1372,7 @@
                         "x": 112.0,
                         "y": 140.175
                     },
-                    "uuid": "47d97676-9969-47d2-9a35-98c44853656f"
+                    "uuid": "82582576-1b12-4cb4-96c7-512dfae07fbc"
                 },
                 {
                     "description": "Pad 2 [GND] of C20 on F.Cu",
@@ -1380,7 +1380,7 @@
                         "x": 126.48,
                         "y": 136.4
                     },
-                    "uuid": "90660bde-b4ec-4ad8-a2cc-e411437fbce1"
+                    "uuid": "29101ab4-adba-4f0d-8274-7e68f17a1cc0"
                 }
             ],
             "severity": "error",
@@ -1395,7 +1395,7 @@
                         "x": 34.48,
                         "y": 128.6
                     },
-                    "uuid": "1d2b436c-4637-4943-8363-43988d3e3f70"
+                    "uuid": "7d2e9827-7705-4467-8902-e29a4ccf413a"
                 },
                 {
                     "description": "Pad 2 [GND] of SW1 on F.Cu",
@@ -1403,7 +1403,7 @@
                         "x": 22.0,
                         "y": 140.5
                     },
-                    "uuid": "7d6516f3-f374-4fd3-9255-c8b2865ef319"
+                    "uuid": "b19f81ca-71ba-4e24-927f-fb9f20e3f4b6"
                 }
             ],
             "severity": "error",
@@ -1418,7 +1418,7 @@
                         "x": 6.48,
                         "y": 109.718
                     },
-                    "uuid": "42a3ad92-2a9c-410a-8b23-4dd97e5b0294"
+                    "uuid": "bbba76bd-66c7-4551-bd38-97ea7859ea23"
                 },
                 {
                     "description": "Pad 2 [GND] of C21 on F.Cu",
@@ -1426,7 +1426,7 @@
                         "x": 15.48,
                         "y": 128.6
                     },
-                    "uuid": "9c0de5b8-c457-4f81-89ef-9f7dbff72e12"
+                    "uuid": "2de6c816-8037-4628-acc4-5f306b415329"
                 }
             ],
             "severity": "error",
@@ -1441,7 +1441,7 @@
                         "x": 129.4375,
                         "y": 132.75
                     },
-                    "uuid": "0898ec59-7534-49ea-959f-a6c7748c793f"
+                    "uuid": "9a53ce97-33ed-4aeb-8f0c-ce9c4041cf1b"
                 },
                 {
                     "description": "Pad 2 [GND] of C5 on F.Cu",
@@ -1449,7 +1449,7 @@
                         "x": 155.0,
                         "y": 142.225
                     },
-                    "uuid": "4a53a169-55d1-415d-af39-e766e7e36333"
+                    "uuid": "60e17a2e-bfbf-497b-b9ed-0fe8067e48d6"
                 }
             ],
             "severity": "error",
@@ -1464,7 +1464,7 @@
                         "x": 128.75,
                         "y": 134.4375
                     },
-                    "uuid": "fbb65de2-980c-434d-8d2c-c1f198a66ef3"
+                    "uuid": "8884c550-fb21-4703-a1be-45f024eb020a"
                 },
                 {
                     "description": "Pad 7 [+5V] of U3 on F.Cu",
@@ -1472,7 +1472,7 @@
                         "x": 128.25,
                         "y": 134.4375
                     },
-                    "uuid": "e7439325-e96c-4931-b9c2-12db75498707"
+                    "uuid": "b5ecaa46-7e30-48c4-9d21-a23d671143a2"
                 }
             ],
             "severity": "error",
@@ -1487,7 +1487,7 @@
                         "x": 72.0,
                         "y": 140.45
                     },
-                    "uuid": "25e86ea6-4133-41e5-8579-e8c01cf2ce53"
+                    "uuid": "5a611151-ba8a-4a07-bf67-7cae38a5235e"
                 },
                 {
                     "description": "Pad 1 [+5V] of C1 on F.Cu",
@@ -1495,7 +1495,7 @@
                         "x": 69.0,
                         "y": 140.45
                     },
-                    "uuid": "951aaab7-27d1-4b5f-8d12-18d3cfc7154d"
+                    "uuid": "0a5d35cc-8807-4b0b-8993-a03bac3336e4"
                 }
             ],
             "severity": "error",
@@ -1510,7 +1510,7 @@
                         "x": 74.85,
                         "y": 142.3
                     },
-                    "uuid": "7537d84a-bd80-4ac8-a772-a5a9390ae703"
+                    "uuid": "9d8fa499-a530-44f7-9037-06e165349458"
                 },
                 {
                     "description": "Pad 1 [+5V] of C3 on F.Cu",
@@ -1518,7 +1518,7 @@
                         "x": 75.05,
                         "y": 145.4
                     },
-                    "uuid": "40a8e47e-712a-4271-acf6-04f356b28bd2"
+                    "uuid": "8356645c-6829-4d05-9a55-d60cc003f6c4"
                 }
             ],
             "severity": "error",
@@ -1533,7 +1533,7 @@
                         "x": 125.52,
                         "y": 136.4
                     },
-                    "uuid": "e425ca97-8441-474a-bf69-ff5072c2569c"
+                    "uuid": "d68d3c13-d8ce-475b-9bfd-3be9bf8d2319"
                 },
                 {
                     "description": "Pad 7 [+5V] of U3 on F.Cu",
@@ -1541,7 +1541,7 @@
                         "x": 128.25,
                         "y": 134.4375
                     },
-                    "uuid": "e7439325-e96c-4931-b9c2-12db75498707"
+                    "uuid": "b5ecaa46-7e30-48c4-9d21-a23d671143a2"
                 }
             ],
             "severity": "error",
@@ -1556,7 +1556,7 @@
                         "x": 72.0,
                         "y": 140.45
                     },
-                    "uuid": "25e86ea6-4133-41e5-8579-e8c01cf2ce53"
+                    "uuid": "5a611151-ba8a-4a07-bf67-7cae38a5235e"
                 },
                 {
                     "description": "Pad 3 [+5V] of U2 on F.Cu",
@@ -1564,7 +1564,7 @@
                         "x": 74.85,
                         "y": 142.3
                     },
-                    "uuid": "7537d84a-bd80-4ac8-a772-a5a9390ae703"
+                    "uuid": "9d8fa499-a530-44f7-9037-06e165349458"
                 }
             ],
             "severity": "error",
@@ -1574,12 +1574,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Pad B9 [+5V] of J1 on F.Cu",
+                    "description": "Pad A4 [+5V] of J1 on F.Cu",
                     "pos": {
                         "x": 59.55,
                         "y": 148.355
                     },
-                    "uuid": "9ad1dc66-0989-4bb9-8df4-687c6f0ef246"
+                    "uuid": "897a3878-e302-4c10-8fd5-1c8ec3484b35"
                 },
                 {
                     "description": "Pad B4 [+5V] of J1 on F.Cu",
@@ -1587,7 +1587,7 @@
                         "x": 64.45,
                         "y": 148.355
                     },
-                    "uuid": "620ae7cc-bea6-4113-92aa-ff6d47e0b2ef"
+                    "uuid": "227e6b99-fd25-47f4-8ea4-2b1d6067df9d"
                 }
             ],
             "severity": "error",
@@ -1602,7 +1602,7 @@
                         "x": 64.45,
                         "y": 148.355
                     },
-                    "uuid": "620ae7cc-bea6-4113-92aa-ff6d47e0b2ef"
+                    "uuid": "227e6b99-fd25-47f4-8ea4-2b1d6067df9d"
                 },
                 {
                     "description": "Pad 5 [+5V] of U4 on F.Cu",
@@ -1610,7 +1610,7 @@
                         "x": 63.1375,
                         "y": 143.0
                     },
-                    "uuid": "bd1b7e8d-e23b-4d9b-a5c8-7ea08f7663bd"
+                    "uuid": "777773f2-fa83-4ca0-88c7-42429da141cf"
                 }
             ],
             "severity": "error",
@@ -1625,7 +1625,7 @@
                         "x": 124.0,
                         "y": 130.775
                     },
-                    "uuid": "14479d7b-c726-42ea-b325-7b60cef2a4c0"
+                    "uuid": "ca9a6478-5fe4-4900-b5ef-ebab8eff69fa"
                 },
                 {
                     "description": "Pad 7 [+5V] of U3 on F.Cu",
@@ -1633,7 +1633,7 @@
                         "x": 128.25,
                         "y": 134.4375
                     },
-                    "uuid": "e7439325-e96c-4931-b9c2-12db75498707"
+                    "uuid": "b5ecaa46-7e30-48c4-9d21-a23d671143a2"
                 }
             ],
             "severity": "error",
@@ -1648,7 +1648,7 @@
                         "x": 63.1375,
                         "y": 143.0
                     },
-                    "uuid": "bd1b7e8d-e23b-4d9b-a5c8-7ea08f7663bd"
+                    "uuid": "777773f2-fa83-4ca0-88c7-42429da141cf"
                 },
                 {
                     "description": "Pad 1 [+5V] of C1 on F.Cu",
@@ -1656,7 +1656,7 @@
                         "x": 69.0,
                         "y": 140.45
                     },
-                    "uuid": "951aaab7-27d1-4b5f-8d12-18d3cfc7154d"
+                    "uuid": "0a5d35cc-8807-4b0b-8993-a03bac3336e4"
                 }
             ],
             "severity": "error",
@@ -1671,15 +1671,15 @@
                         "x": 26.15,
                         "y": 127.0
                     },
-                    "uuid": "4f050035-7217-4d8d-bf1c-637eeaed1269"
+                    "uuid": "995aafb5-1a53-44f8-ac8f-05a7fcd32e96"
                 },
                 {
-                    "description": "Pad B9 [+5V] of J1 on F.Cu",
+                    "description": "Pad A4 [+5V] of J1 on F.Cu",
                     "pos": {
                         "x": 59.55,
                         "y": 148.355
                     },
-                    "uuid": "9ad1dc66-0989-4bb9-8df4-687c6f0ef246"
+                    "uuid": "897a3878-e302-4c10-8fd5-1c8ec3484b35"
                 }
             ],
             "severity": "error",
@@ -1694,7 +1694,7 @@
                         "x": 74.85,
                         "y": 142.3
                     },
-                    "uuid": "7537d84a-bd80-4ac8-a772-a5a9390ae703"
+                    "uuid": "9d8fa499-a530-44f7-9037-06e165349458"
                 },
                 {
                     "description": "Pad 1 [+5V] of C19 on F.Cu",
@@ -1702,7 +1702,7 @@
                         "x": 124.0,
                         "y": 130.775
                     },
-                    "uuid": "14479d7b-c726-42ea-b325-7b60cef2a4c0"
+                    "uuid": "ca9a6478-5fe4-4900-b5ef-ebab8eff69fa"
                 }
             ],
             "severity": "error",
@@ -1717,7 +1717,7 @@
                         "x": 57.5,
                         "y": 146.11
                     },
-                    "uuid": "aca7b2b8-65d5-4f49-a417-3409a9997d2c"
+                    "uuid": "3ceeca7f-38f3-4436-bbb3-cc2c779c5143"
                 },
                 {
                     "description": "Pad A5 [CC1] of J1 on F.Cu",
@@ -1725,7 +1725,7 @@
                         "x": 60.75,
                         "y": 148.355
                     },
-                    "uuid": "34ec3142-955d-4086-9737-84ff24a6ba09"
+                    "uuid": "2d5da4cf-129e-4d8f-a7d7-81623efcf018"
                 }
             ],
             "severity": "error",
@@ -1740,7 +1740,7 @@
                         "x": 61.75,
                         "y": 148.355
                     },
-                    "uuid": "e7cc0013-47ca-4e73-9b6e-d195be961cb8"
+                    "uuid": "60ebe706-f0c5-447e-bb80-62b705761828"
                 },
                 {
                     "description": "Pad B6 [USB_DP] of J1 on F.Cu",
@@ -1748,7 +1748,7 @@
                         "x": 62.75,
                         "y": 148.355
                     },
-                    "uuid": "cb60a96a-8891-46f7-b664-2e96b920b965"
+                    "uuid": "c35972a3-8f60-4be5-94ee-5f506ccdd737"
                 }
             ],
             "severity": "error",
@@ -1763,7 +1763,7 @@
                         "x": 63.1375,
                         "y": 142.05
                     },
-                    "uuid": "f56a8f09-f862-4d54-af6e-74e1f06499e3"
+                    "uuid": "02dac773-77d7-4569-9091-3c110743eeaf"
                 },
                 {
                     "description": "Pad 1 [USB_DP] of U4 on F.Cu",
@@ -1771,7 +1771,7 @@
                         "x": 60.8625,
                         "y": 142.05
                     },
-                    "uuid": "a334d9f0-99e7-4d1a-8a52-1a0bda090074"
+                    "uuid": "90422e98-45d0-4dfe-977f-fb860ee8637c"
                 }
             ],
             "severity": "error",
@@ -1786,7 +1786,7 @@
                         "x": 62.75,
                         "y": 148.355
                     },
-                    "uuid": "cb60a96a-8891-46f7-b664-2e96b920b965"
+                    "uuid": "c35972a3-8f60-4be5-94ee-5f506ccdd737"
                 },
                 {
                     "description": "Pad 6 [USB_DP] of U4 on F.Cu",
@@ -1794,7 +1794,7 @@
                         "x": 63.1375,
                         "y": 142.05
                     },
-                    "uuid": "f56a8f09-f862-4d54-af6e-74e1f06499e3"
+                    "uuid": "02dac773-77d7-4569-9091-3c110743eeaf"
                 }
             ],
             "severity": "error",
@@ -1809,7 +1809,7 @@
                         "x": 63.1375,
                         "y": 142.05
                     },
-                    "uuid": "f56a8f09-f862-4d54-af6e-74e1f06499e3"
+                    "uuid": "02dac773-77d7-4569-9091-3c110743eeaf"
                 },
                 {
                     "description": "Pad 14 [USB_DP] of U1 on F.Cu",
@@ -1817,7 +1817,7 @@
                         "x": 161.5,
                         "y": 128.25
                     },
-                    "uuid": "2eca609f-85fa-4e25-9b02-5cf4547b957b"
+                    "uuid": "618b277f-52fe-450f-9263-25649a7d60ee"
                 }
             ],
             "severity": "error",
@@ -1832,7 +1832,7 @@
                         "x": 61.25,
                         "y": 148.355
                     },
-                    "uuid": "1080e21f-1be5-4100-a162-7fba06b897d6"
+                    "uuid": "3bf4e49e-bdc7-459d-b633-513391e980a3"
                 },
                 {
                     "description": "Pad A7 [USB_DN] of J1 on F.Cu",
@@ -1840,7 +1840,7 @@
                         "x": 62.25,
                         "y": 148.355
                     },
-                    "uuid": "530446e2-9896-432e-a4da-17a74d136e8b"
+                    "uuid": "2b57a64b-5a1f-411b-a1ad-be3b7d225fc7"
                 }
             ],
             "severity": "error",
@@ -1855,7 +1855,7 @@
                         "x": 63.1375,
                         "y": 143.95
                     },
-                    "uuid": "8abfcbbc-824e-4f9b-9eab-d7d66035749a"
+                    "uuid": "3ef976db-132a-4642-9590-1bd7699bfab2"
                 },
                 {
                     "description": "Pad 3 [USB_DN] of U4 on F.Cu",
@@ -1863,7 +1863,7 @@
                         "x": 60.8625,
                         "y": 143.95
                     },
-                    "uuid": "2c1cacd9-620b-458e-bd5a-a304ca335f28"
+                    "uuid": "1de7e79e-fa52-47b4-9a05-6956fd931de8"
                 }
             ],
             "severity": "error",
@@ -1878,7 +1878,7 @@
                         "x": 60.8625,
                         "y": 143.95
                     },
-                    "uuid": "2c1cacd9-620b-458e-bd5a-a304ca335f28"
+                    "uuid": "1de7e79e-fa52-47b4-9a05-6956fd931de8"
                 },
                 {
                     "description": "Pad B7 [USB_DN] of J1 on F.Cu",
@@ -1886,7 +1886,7 @@
                         "x": 61.25,
                         "y": 148.355
                     },
-                    "uuid": "1080e21f-1be5-4100-a162-7fba06b897d6"
+                    "uuid": "3bf4e49e-bdc7-459d-b633-513391e980a3"
                 }
             ],
             "severity": "error",
@@ -1901,7 +1901,7 @@
                         "x": 63.1375,
                         "y": 143.95
                     },
-                    "uuid": "8abfcbbc-824e-4f9b-9eab-d7d66035749a"
+                    "uuid": "3ef976db-132a-4642-9590-1bd7699bfab2"
                 },
                 {
                     "description": "Pad 13 [USB_DN] of U1 on F.Cu",
@@ -1909,7 +1909,7 @@
                         "x": 162.77,
                         "y": 128.25
                     },
-                    "uuid": "0eec1214-0312-4122-9b56-394492b629c1"
+                    "uuid": "514c3373-19f7-4691-a83d-38b4d6b2fdb9"
                 }
             ],
             "severity": "error",
@@ -1924,7 +1924,7 @@
                         "x": 63.75,
                         "y": 148.355
                     },
-                    "uuid": "3a5e2964-c53f-4d54-9c9d-b1d5bd9e44f7"
+                    "uuid": "dcf68e41-8a30-4cc6-b320-429f7d94a8aa"
                 },
                 {
                     "description": "Pad 1 [CC2] of R2 on F.Cu",
@@ -1932,7 +1932,7 @@
                         "x": 66.5,
                         "y": 146.11
                     },
-                    "uuid": "f5f661ec-f3de-46fc-8b48-a89d2c85a58b"
+                    "uuid": "6731eeeb-ca3d-4789-9a7b-32dc5716a12c"
                 }
             ],
             "severity": "error",
@@ -1947,7 +1947,7 @@
                         "x": 98.85,
                         "y": 128.15
                     },
-                    "uuid": "c7aa9766-b833-4bde-be8b-f407fe7ac944"
+                    "uuid": "969df0c4-4af6-4ff4-a467-7352986bd338"
                 },
                 {
                     "description": "Pad 15 [+3V3] of J2 on F.Cu",
@@ -1955,7 +1955,7 @@
                         "x": 98.35,
                         "y": 128.15
                     },
-                    "uuid": "c46436aa-fc2a-4529-a700-29bf228bda80"
+                    "uuid": "e484f6f1-aa69-4a34-a129-cb1410175848"
                 }
             ],
             "severity": "error",
@@ -1970,7 +1970,7 @@
                         "x": 104.8,
                         "y": 137.775
                     },
-                    "uuid": "9fda896f-470c-4458-90e0-3e845679ce68"
+                    "uuid": "bf0431f3-90b4-40fe-ba40-3ddefc8e1fbf"
                 },
                 {
                     "description": "Pad 1 [+3V3] of C17 on F.Cu",
@@ -1978,7 +1978,7 @@
                         "x": 107.3,
                         "y": 137.48
                     },
-                    "uuid": "b001d43e-8cb0-4eeb-9662-3e174934f622"
+                    "uuid": "34a5220b-a58b-4717-895d-cd65e1a624f8"
                 }
             ],
             "severity": "error",
@@ -1993,7 +1993,7 @@
                         "x": 155.0,
                         "y": 143.775
                     },
-                    "uuid": "4a26d57e-2099-4fee-af65-5b0083522f6e"
+                    "uuid": "2a3f613d-bc73-4ac3-a294-55f397ccc34e"
                 },
                 {
                     "description": "Pad 1 [+3V3] of C6 on F.Cu",
@@ -2001,7 +2001,7 @@
                         "x": 157.5,
                         "y": 143.48
                     },
-                    "uuid": "487464eb-e730-4fef-8379-41b4cd3202e3"
+                    "uuid": "17382ff2-c884-4fb4-8409-a4630b1fc5cc"
                 }
             ],
             "severity": "error",
@@ -2016,7 +2016,7 @@
                         "x": 155.0,
                         "y": 136.01
                     },
-                    "uuid": "5dfccf77-4388-4167-b023-c674175b7a26"
+                    "uuid": "46c6dcb5-74ba-44f8-af1a-1e7603ac41aa"
                 },
                 {
                     "description": "Pad 1 [+3V3] of R3 on F.Cu",
@@ -2024,7 +2024,7 @@
                         "x": 155.0,
                         "y": 131.51
                     },
-                    "uuid": "09b6676d-15a6-4a17-8819-07aa3e9e7516"
+                    "uuid": "6d050451-43e5-4df7-8e06-ffbd94bbc432"
                 }
             ],
             "severity": "error",
@@ -2039,7 +2039,7 @@
                         "x": 79.55,
                         "y": 145.4
                     },
-                    "uuid": "59a54baa-8d54-4134-aca9-2c1c838c8fe7"
+                    "uuid": "d3395492-f866-4da4-83a3-21dd7cbbb24c"
                 },
                 {
                     "description": "Pad 2 [+3V3] of U2 on F.Cu",
@@ -2047,7 +2047,7 @@
                         "x": 81.15,
                         "y": 140.0
                     },
-                    "uuid": "a3d58d01-2600-4504-a528-b7a106907154"
+                    "uuid": "95779491-d289-4a63-baf0-87ed46b48818"
                 }
             ],
             "severity": "error",
@@ -2062,7 +2062,7 @@
                         "x": 104.8,
                         "y": 137.775
                     },
-                    "uuid": "9fda896f-470c-4458-90e0-3e845679ce68"
+                    "uuid": "bf0431f3-90b4-40fe-ba40-3ddefc8e1fbf"
                 },
                 {
                     "description": "Pad 1 [+3V3] of L1 on F.Cu",
@@ -2070,7 +2070,7 @@
                         "x": 100.6,
                         "y": 142.0
                     },
-                    "uuid": "5703c8f6-5525-4f09-bbcb-28d5977b26e4"
+                    "uuid": "715bc4a3-457d-44ee-945d-70ddd8138c36"
                 }
             ],
             "severity": "error",
@@ -2085,7 +2085,7 @@
                         "x": 81.15,
                         "y": 140.0
                     },
-                    "uuid": "a3d58d01-2600-4504-a528-b7a106907154"
+                    "uuid": "95779491-d289-4a63-baf0-87ed46b48818"
                 },
                 {
                     "description": "Pad 2 [+3V3] of U2 on F.Cu",
@@ -2093,7 +2093,7 @@
                         "x": 74.85,
                         "y": 140.0
                     },
-                    "uuid": "19a94435-55fe-4fb3-85d6-f4317dd7fa68"
+                    "uuid": "c78efb46-9157-4b15-8879-0a7a72e4bc7c"
                 }
             ],
             "severity": "error",
@@ -2108,7 +2108,7 @@
                         "x": 155.0,
                         "y": 143.775
                     },
-                    "uuid": "4a26d57e-2099-4fee-af65-5b0083522f6e"
+                    "uuid": "2a3f613d-bc73-4ac3-a294-55f397ccc34e"
                 },
                 {
                     "description": "Pad 1 [+3V3] of R4 on F.Cu",
@@ -2116,7 +2116,7 @@
                         "x": 155.0,
                         "y": 136.01
                     },
-                    "uuid": "5dfccf77-4388-4167-b023-c674175b7a26"
+                    "uuid": "46c6dcb5-74ba-44f8-af1a-1e7603ac41aa"
                 }
             ],
             "severity": "error",
@@ -2131,7 +2131,7 @@
                         "x": 98.85,
                         "y": 128.15
                     },
-                    "uuid": "c7aa9766-b833-4bde-be8b-f407fe7ac944"
+                    "uuid": "969df0c4-4af6-4ff4-a467-7352986bd338"
                 },
                 {
                     "description": "Pad 1 [+3V3] of C16 on F.Cu",
@@ -2139,7 +2139,7 @@
                         "x": 104.8,
                         "y": 137.775
                     },
-                    "uuid": "9fda896f-470c-4458-90e0-3e845679ce68"
+                    "uuid": "bf0431f3-90b4-40fe-ba40-3ddefc8e1fbf"
                 }
             ],
             "severity": "error",
@@ -2154,7 +2154,7 @@
                         "x": 100.6,
                         "y": 142.0
                     },
-                    "uuid": "5703c8f6-5525-4f09-bbcb-28d5977b26e4"
+                    "uuid": "715bc4a3-457d-44ee-945d-70ddd8138c36"
                 },
                 {
                     "description": "Pad 2 [+3V3] of U2 on F.Cu",
@@ -2162,7 +2162,7 @@
                         "x": 81.15,
                         "y": 140.0
                     },
-                    "uuid": "a3d58d01-2600-4504-a528-b7a106907154"
+                    "uuid": "95779491-d289-4a63-baf0-87ed46b48818"
                 }
             ],
             "severity": "error",
@@ -2177,7 +2177,7 @@
                         "x": 155.0,
                         "y": 131.51
                     },
-                    "uuid": "09b6676d-15a6-4a17-8819-07aa3e9e7516"
+                    "uuid": "6d050451-43e5-4df7-8e06-ffbd94bbc432"
                 },
                 {
                     "description": "Pad 2 [+3V3] of U1 on F.Cu",
@@ -2185,7 +2185,7 @@
                         "x": 176.74,
                         "y": 128.25
                     },
-                    "uuid": "3acdaf16-8d05-4ade-800d-7491bbf7d5fc"
+                    "uuid": "273d3647-61be-48d4-9623-fe45857b1e8c"
                 }
             ],
             "severity": "error",
@@ -2200,7 +2200,7 @@
                         "x": 47.2,
                         "y": 136.0
                     },
-                    "uuid": "b0dade83-5e72-4d25-a621-5a6aadfe954e"
+                    "uuid": "447a03b2-4175-4376-b170-186a88f2c857"
                 },
                 {
                     "description": "Pad 2 [+3V3] of U2 on F.Cu",
@@ -2208,7 +2208,7 @@
                         "x": 74.85,
                         "y": 140.0
                     },
-                    "uuid": "19a94435-55fe-4fb3-85d6-f4317dd7fa68"
+                    "uuid": "c78efb46-9157-4b15-8879-0a7a72e4bc7c"
                 }
             ],
             "severity": "error",
@@ -2223,7 +2223,7 @@
                         "x": 107.3,
                         "y": 137.48
                     },
-                    "uuid": "b001d43e-8cb0-4eeb-9662-3e174934f622"
+                    "uuid": "34a5220b-a58b-4717-895d-cd65e1a624f8"
                 },
                 {
                     "description": "Pad 1 [+3V3] of R4 on F.Cu",
@@ -2231,7 +2231,7 @@
                         "x": 155.0,
                         "y": 136.01
                     },
-                    "uuid": "5dfccf77-4388-4167-b023-c674175b7a26"
+                    "uuid": "46c6dcb5-74ba-44f8-af1a-1e7603ac41aa"
                 }
             ],
             "severity": "error",
@@ -2246,7 +2246,7 @@
                         "x": 157.5,
                         "y": 131.48
                     },
-                    "uuid": "ada5f4d2-65be-460f-a0f2-996732503f4d"
+                    "uuid": "f1131ead-6d76-43e3-8897-ecd855b39fa3"
                 },
                 {
                     "description": "Pad 2 [EN] of R3 on F.Cu",
@@ -2254,7 +2254,7 @@
                         "x": 155.0,
                         "y": 130.49
                     },
-                    "uuid": "d092beb3-d3c4-4e03-aa7d-0821ef5799f7"
+                    "uuid": "f90b2344-991b-4d6a-8213-bbd0a0c309d1"
                 }
             ],
             "severity": "error",
@@ -2269,7 +2269,7 @@
                         "x": 157.5,
                         "y": 131.48
                     },
-                    "uuid": "ada5f4d2-65be-460f-a0f2-996732503f4d"
+                    "uuid": "f1131ead-6d76-43e3-8897-ecd855b39fa3"
                 },
                 {
                     "description": "Pad 3 [EN] of U1 on F.Cu",
@@ -2277,7 +2277,7 @@
                         "x": 175.47,
                         "y": 128.25
                     },
-                    "uuid": "cd4d8635-2f44-46e4-b518-12b01e76be9d"
+                    "uuid": "11c0f5d8-bf94-4fa1-95f7-0246d568c5bc"
                 }
             ],
             "severity": "error",
@@ -2292,7 +2292,7 @@
                         "x": 164.9,
                         "y": 151.0
                     },
-                    "uuid": "a69d8f18-6eb4-4015-adda-54f0d730df20"
+                    "uuid": "4bf921fb-c0b2-416d-aee1-67ece49e04f5"
                 },
                 {
                     "description": "Pad 1 [EN] of C7 on F.Cu",
@@ -2300,7 +2300,7 @@
                         "x": 157.5,
                         "y": 131.48
                     },
-                    "uuid": "ada5f4d2-65be-460f-a0f2-996732503f4d"
+                    "uuid": "f1131ead-6d76-43e3-8897-ecd855b39fa3"
                 }
             ],
             "severity": "error",
@@ -2315,7 +2315,7 @@
                         "x": 127.25,
                         "y": 131.5625
                     },
-                    "uuid": "5d79ea18-91dd-4434-919d-b26e981724f2"
+                    "uuid": "afead0d1-c6fd-41e6-93a5-eb49a46c1686"
                 },
                 {
                     "description": "Pad 4 [I2S_BCLK] of U1 on F.Cu",
@@ -2323,7 +2323,7 @@
                         "x": 174.2,
                         "y": 128.25
                     },
-                    "uuid": "ade0fe69-6997-4eeb-b8a8-b57461de076a"
+                    "uuid": "4b94bafa-0ca3-4a5b-87c2-ff419a1a293c"
                 }
             ],
             "severity": "error",
@@ -2338,7 +2338,7 @@
                         "x": 128.25,
                         "y": 131.5625
                     },
-                    "uuid": "60ec3306-e4b4-4275-b089-9f7a39084fba"
+                    "uuid": "d8d93851-fa77-4586-bb9b-67dcee98e1dc"
                 },
                 {
                     "description": "Pad 5 [I2S_LRCLK] of U1 on F.Cu",
@@ -2346,7 +2346,7 @@
                         "x": 172.93,
                         "y": 128.25
                     },
-                    "uuid": "ee41b241-443e-4fa8-b817-bb769fabcbcc"
+                    "uuid": "6fb4ba91-cb1c-491c-925b-0c9dddc93193"
                 }
             ],
             "severity": "error",
@@ -2361,7 +2361,7 @@
                         "x": 126.5625,
                         "y": 132.25
                     },
-                    "uuid": "23f9cb78-8204-44cf-ad71-17dd5ab0fe7e"
+                    "uuid": "cfd0eaa5-c173-4ddb-aa12-65f66dd375e9"
                 },
                 {
                     "description": "Pad 6 [I2S_DIN] of U1 on F.Cu",
@@ -2369,7 +2369,7 @@
                         "x": 171.66,
                         "y": 128.25
                     },
-                    "uuid": "fab6943e-9207-4a58-a653-2b67a22817ea"
+                    "uuid": "00405acc-2701-4673-a6f7-9044f2f5b350"
                 }
             ],
             "severity": "error",
@@ -2384,7 +2384,7 @@
                         "x": 124.0,
                         "y": 135.51
                     },
-                    "uuid": "4a18d116-f5c1-47cb-a083-0c528cf75b90"
+                    "uuid": "3c56e2c0-e10e-4a3f-86cc-b7f6cedeb063"
                 },
                 {
                     "description": "Pad 7 [AMP_SD_IO] of U1 on F.Cu",
@@ -2392,7 +2392,7 @@
                         "x": 170.39,
                         "y": 128.25
                     },
-                    "uuid": "55aa38cd-9b84-4317-b262-be96e202d684"
+                    "uuid": "a53bdde8-f8e6-462c-b13e-d67d5920fba8"
                 }
             ],
             "severity": "error",
@@ -2407,7 +2407,7 @@
                         "x": 14.52,
                         "y": 128.6
                     },
-                    "uuid": "11506f9a-4381-43c6-9c2c-3f8ab48cb93b"
+                    "uuid": "7c9ec5c7-63bc-484b-bac2-444ab5631bdb"
                 },
                 {
                     "description": "Pad 1 [BTN_A] of SW1 on F.Cu",
@@ -2415,7 +2415,7 @@
                         "x": 8.0,
                         "y": 135.5
                     },
-                    "uuid": "fef89bcf-a219-4b13-b55a-89f22b33377f"
+                    "uuid": "a6a0f540-8717-4095-a22f-0c77d6d2e384"
                 }
             ],
             "severity": "error",
@@ -2430,7 +2430,7 @@
                         "x": 169.12,
                         "y": 128.25
                     },
-                    "uuid": "d7252827-a2f2-4f22-95be-7ec94f819ed5"
+                    "uuid": "e0385633-fc92-40fb-aee2-554a4d20464b"
                 },
                 {
                     "description": "Pad 1 [BTN_A] of C21 on F.Cu",
@@ -2438,7 +2438,7 @@
                         "x": 14.52,
                         "y": 128.6
                     },
-                    "uuid": "11506f9a-4381-43c6-9c2c-3f8ab48cb93b"
+                    "uuid": "7c9ec5c7-63bc-484b-bac2-444ab5631bdb"
                 }
             ],
             "severity": "error",
@@ -2453,7 +2453,7 @@
                         "x": 33.52,
                         "y": 128.6
                     },
-                    "uuid": "33236842-a00f-4fe0-964e-60caf8d02062"
+                    "uuid": "d2fc2302-0650-49bc-b2eb-b5c0541ed1b6"
                 },
                 {
                     "description": "Pad 1 [BTN_B] of SW2 on F.Cu",
@@ -2461,7 +2461,7 @@
                         "x": 27.0,
                         "y": 135.5
                     },
-                    "uuid": "7c014d99-50e4-4ef4-9a5d-f855a92626c1"
+                    "uuid": "3f6c2bea-ab10-4608-a803-c9c2cfa3e512"
                 }
             ],
             "severity": "error",
@@ -2476,7 +2476,7 @@
                         "x": 167.85,
                         "y": 128.25
                     },
-                    "uuid": "9be87c7b-2e5b-4ead-91a0-f866033d3541"
+                    "uuid": "e9db786d-6584-4ed8-adb6-1a361569417f"
                 },
                 {
                     "description": "Pad 1 [BTN_B] of C22 on F.Cu",
@@ -2484,7 +2484,7 @@
                         "x": 33.52,
                         "y": 128.6
                     },
-                    "uuid": "33236842-a00f-4fe0-964e-60caf8d02062"
+                    "uuid": "d2fc2302-0650-49bc-b2eb-b5c0541ed1b6"
                 }
             ],
             "severity": "error",
@@ -2499,7 +2499,7 @@
                         "x": 96.35,
                         "y": 128.15
                     },
-                    "uuid": "84ce981c-79ae-4d91-9e05-b3c90db778c3"
+                    "uuid": "a4997770-15aa-4060-9c3b-045ac17340af"
                 },
                 {
                     "description": "Pad 17 [EPD_DC] of U1 on F.Cu",
@@ -2507,7 +2507,7 @@
                         "x": 160.25,
                         "y": 132.555
                     },
-                    "uuid": "43cdfb11-0024-476d-b67b-472bbca1d364"
+                    "uuid": "ee719dd0-f15e-4921-a370-dc733b432bf9"
                 }
             ],
             "severity": "error",
@@ -2522,7 +2522,7 @@
                         "x": 96.85,
                         "y": 128.15
                     },
-                    "uuid": "fee4e915-ffa3-4a68-b210-6c108a5bb3dd"
+                    "uuid": "af8996fb-27da-4f5a-89ce-3759771d2994"
                 },
                 {
                     "description": "Pad 18 [EPD_CS] of U1 on F.Cu",
@@ -2530,7 +2530,7 @@
                         "x": 160.25,
                         "y": 133.825
                     },
-                    "uuid": "82250c0a-ec2f-4657-84f8-436835640e87"
+                    "uuid": "b1941bb8-2d6e-4afc-8728-a01bfdfb3f5a"
                 }
             ],
             "severity": "error",
@@ -2545,7 +2545,7 @@
                         "x": 97.85,
                         "y": 128.15
                     },
-                    "uuid": "19d008f9-e2fd-4c43-b384-07068e278555"
+                    "uuid": "27874a1f-df8a-4ed6-b8b7-d777ac28251d"
                 },
                 {
                     "description": "Pad 19 [EPD_MOSI] of U1 on F.Cu",
@@ -2553,7 +2553,7 @@
                         "x": 160.25,
                         "y": 135.095
                     },
-                    "uuid": "c2d6cbf3-f788-468c-91e9-8c99e7ebedaa"
+                    "uuid": "92dc93ce-c1d4-42b8-99da-a9cb131bbb0b"
                 }
             ],
             "severity": "error",
@@ -2568,7 +2568,7 @@
                         "x": 97.35,
                         "y": 128.15
                     },
-                    "uuid": "81aa144a-17cb-45f5-b020-ce66034bc822"
+                    "uuid": "0276f03e-e0d1-43a2-ba16-630efa06dca7"
                 },
                 {
                     "description": "Pad 20 [EPD_SCK] of U1 on F.Cu",
@@ -2576,7 +2576,7 @@
                         "x": 160.25,
                         "y": 136.365
                     },
-                    "uuid": "3fa0691a-4f9c-4caf-9c0e-e518dfb1b688"
+                    "uuid": "c1394139-eb37-40a1-a0cf-38b35eb5d907"
                 }
             ],
             "severity": "error",
@@ -2591,7 +2591,7 @@
                         "x": 95.35,
                         "y": 128.15
                     },
-                    "uuid": "bd71c1b2-5024-47cb-be9a-70ae2d121e72"
+                    "uuid": "7636b7ea-0593-4496-8d4f-f181906a0ae3"
                 },
                 {
                     "description": "Pad 21 [EPD_BUSY] of U1 on F.Cu",
@@ -2599,7 +2599,7 @@
                         "x": 160.25,
                         "y": 137.635
                     },
-                    "uuid": "01e24d53-293d-45d1-b03f-1a453a508675"
+                    "uuid": "7e2373a9-1a1c-4e21-a07d-d16a8a1cfc55"
                 }
             ],
             "severity": "error",
@@ -2614,7 +2614,7 @@
                         "x": 95.85,
                         "y": 128.15
                     },
-                    "uuid": "88402358-bd26-4f8f-9c8c-2c73a6ff6956"
+                    "uuid": "5339cbb1-f303-4082-a99f-cf8eec9bbf7e"
                 },
                 {
                     "description": "Pad 22 [EPD_RST] of U1 on F.Cu",
@@ -2622,7 +2622,7 @@
                         "x": 160.25,
                         "y": 138.905
                     },
-                    "uuid": "1d8224fe-afff-4ccf-b780-4322304c4d6e"
+                    "uuid": "b4372caa-8447-44d3-92a8-4fb88622fdbd"
                 }
             ],
             "severity": "error",
@@ -2637,7 +2637,7 @@
                         "x": 158.9,
                         "y": 151.0
                     },
-                    "uuid": "abeaa857-ea7d-4eb1-9ffb-cf23cb1c223d"
+                    "uuid": "1664a9a9-ec42-42f0-92ff-1540cf86ce0c"
                 },
                 {
                     "description": "Pad 27 [BOOT] of U1 on F.Cu",
@@ -2645,7 +2645,7 @@
                         "x": 161.5,
                         "y": 145.75
                     },
-                    "uuid": "3bd03e19-87af-4349-8213-228c79054ca0"
+                    "uuid": "7758f81d-fee3-4840-82de-11d263485a38"
                 }
             ],
             "severity": "error",
@@ -2660,7 +2660,7 @@
                         "x": 161.5,
                         "y": 145.75
                     },
-                    "uuid": "3bd03e19-87af-4349-8213-228c79054ca0"
+                    "uuid": "7758f81d-fee3-4840-82de-11d263485a38"
                 },
                 {
                     "description": "Pad 2 [BOOT] of R4 on F.Cu",
@@ -2668,7 +2668,7 @@
                         "x": 155.0,
                         "y": 134.99
                     },
-                    "uuid": "e4e68111-a299-4131-8b6e-08133bc2e89a"
+                    "uuid": "416905bf-dc07-4bee-b79d-8806d8229734"
                 }
             ],
             "severity": "error",
@@ -2683,7 +2683,7 @@
                         "x": 150.0,
                         "y": 133.51
                     },
-                    "uuid": "050fb3bd-29d5-45c5-ad79-71637821de55"
+                    "uuid": "a858c166-c225-4712-a20f-820e8ac6c5a1"
                 },
                 {
                     "description": "Pad 31 [LED_DATA_IO] of U1 on F.Cu",
@@ -2691,7 +2691,7 @@
                         "x": 166.58,
                         "y": 145.75
                     },
-                    "uuid": "d1f4d1a1-d3c5-401e-b3f8-85a3b922a3c5"
+                    "uuid": "657b7229-98a4-413d-9556-6aeb2d6584d7"
                 }
             ],
             "severity": "error",
@@ -2706,7 +2706,7 @@
                         "x": 48.8,
                         "y": 136.0
                     },
-                    "uuid": "0bcaa991-f378-4b60-a24c-1c31ba23dd2f"
+                    "uuid": "443c13ea-c4c1-4e56-a2e3-763d055f6cc6"
                 },
                 {
                     "description": "Pad 1 [LIGHT] of R8 on F.Cu",
@@ -2714,7 +2714,7 @@
                         "x": 47.49,
                         "y": 139.5
                     },
-                    "uuid": "3e768ec5-ea0c-4b5f-a7cc-0f52e12a87d4"
+                    "uuid": "8e4cbca9-beca-44d5-aeab-b4317afc4303"
                 }
             ],
             "severity": "error",
@@ -2729,7 +2729,7 @@
                         "x": 176.74,
                         "y": 145.75
                     },
-                    "uuid": "641b9806-dc63-40ff-b911-caad60a96bc4"
+                    "uuid": "52eb65ed-afba-4edb-9d8e-977df4105a8b"
                 },
                 {
                     "description": "Pad 2 [LIGHT] of U5 on F.Cu",
@@ -2737,7 +2737,7 @@
                         "x": 48.8,
                         "y": 136.0
                     },
-                    "uuid": "0bcaa991-f378-4b60-a24c-1c31ba23dd2f"
+                    "uuid": "443c13ea-c4c1-4e56-a2e3-763d055f6cc6"
                 }
             ],
             "severity": "error",
@@ -2752,7 +2752,7 @@
                         "x": 107.99,
                         "y": 144.6
                     },
-                    "uuid": "59b0676e-4352-4328-ab9c-192c46527979"
+                    "uuid": "848fb44d-d4f7-4e69-b5c6-23ad8eb8a688"
                 },
                 {
                     "description": "Pad 1 [EPD_GDR] of Q1 on F.Cu",
@@ -2760,7 +2760,7 @@
                         "x": 107.5,
                         "y": 140.35
                     },
-                    "uuid": "dd8961b9-93a6-4b72-a9ec-7f9f729d9ffe"
+                    "uuid": "10dfead7-fe4c-4002-8963-664033dd44ef"
                 }
             ],
             "severity": "error",
@@ -2775,7 +2775,7 @@
                         "x": 107.5,
                         "y": 140.35
                     },
-                    "uuid": "dd8961b9-93a6-4b72-a9ec-7f9f729d9ffe"
+                    "uuid": "10dfead7-fe4c-4002-8963-664033dd44ef"
                 },
                 {
                     "description": "Pad 2 [EPD_GDR] of J2 on F.Cu",
@@ -2783,7 +2783,7 @@
                         "x": 91.85,
                         "y": 128.15
                     },
-                    "uuid": "975ef1cf-2a2b-4844-a34f-76f9cfd7d79a"
+                    "uuid": "e47bfbdb-133a-4dc4-bc01-645d9fb369b1"
                 }
             ],
             "severity": "error",
@@ -2798,7 +2798,7 @@
                         "x": 107.5,
                         "y": 141.65
                     },
-                    "uuid": "3dbcb271-449b-4820-b852-80eb667d854e"
+                    "uuid": "4f0c9d1f-1155-424d-a27b-8b4c84dc59bf"
                 },
                 {
                     "description": "Pad 1 [EPD_RESE] of R6 on F.Cu",
@@ -2806,7 +2806,7 @@
                         "x": 112.0,
                         "y": 141.825
                     },
-                    "uuid": "05ea7e78-9890-4097-9894-ce9f39948d88"
+                    "uuid": "a52b75a3-12f6-435e-aaca-183b273f0068"
                 }
             ],
             "severity": "error",
@@ -2821,7 +2821,7 @@
                         "x": 92.35,
                         "y": 128.15
                     },
-                    "uuid": "d54b4d9b-56ad-420e-9c9c-786b2c3eb466"
+                    "uuid": "3fb02999-4ec4-433c-aad7-714877c8be83"
                 },
                 {
                     "description": "Pad 2 [EPD_RESE] of Q1 on F.Cu",
@@ -2829,7 +2829,7 @@
                         "x": 107.5,
                         "y": 141.65
                     },
-                    "uuid": "3dbcb271-449b-4820-b852-80eb667d854e"
+                    "uuid": "4f0c9d1f-1155-424d-a27b-8b4c84dc59bf"
                 }
             ],
             "severity": "error",
@@ -2844,7 +2844,7 @@
                         "x": 88.0,
                         "y": 137.775
                     },
-                    "uuid": "53b63a02-b442-440e-bf35-23de2515c968"
+                    "uuid": "555070d4-a1da-49e5-890c-3b661919ce3e"
                 },
                 {
                     "description": "Pad 5 [EPD_VSHR] of J2 on F.Cu",
@@ -2852,7 +2852,7 @@
                         "x": 93.35,
                         "y": 128.15
                     },
-                    "uuid": "647b4af4-eed9-4507-a8b7-98b30fe548d1"
+                    "uuid": "df661fc8-3a2c-4adb-9cbc-248edae5d200"
                 }
             ],
             "severity": "error",
@@ -2867,7 +2867,7 @@
                         "x": 90.1,
                         "y": 137.775
                     },
-                    "uuid": "5eb04730-bcb3-4b72-a947-4e0c59bd3ebc"
+                    "uuid": "b02a9cec-17cd-431b-8b45-89ae70cff9f5"
                 },
                 {
                     "description": "Pad 18 [EPD_VDD] of J2 on F.Cu",
@@ -2875,7 +2875,7 @@
                         "x": 99.85,
                         "y": 128.15
                     },
-                    "uuid": "e29e833d-3744-4225-94c2-dae016a8b105"
+                    "uuid": "be33c6f1-f5c9-40c6-82fa-a0f7e9fd63e6"
                 }
             ],
             "severity": "error",
@@ -2890,7 +2890,7 @@
                         "x": 92.2,
                         "y": 137.775
                     },
-                    "uuid": "e4bbfb3d-0fbe-4d35-986e-dd05bde465df"
+                    "uuid": "bd32e506-8ddc-4f28-b662-544cef0f99ee"
                 },
                 {
                     "description": "Pad 19 [EPD_VPP] of J2 on F.Cu",
@@ -2898,7 +2898,7 @@
                         "x": 100.35,
                         "y": 128.15
                     },
-                    "uuid": "cdd074a6-71ca-4229-8bb4-3e708947048d"
+                    "uuid": "27148f12-5493-4aaf-a315-2e1fddfc9aea"
                 }
             ],
             "severity": "error",
@@ -2913,7 +2913,7 @@
                         "x": 94.3,
                         "y": 137.775
                     },
-                    "uuid": "ee2c9a89-c816-44a8-9e92-94f034692988"
+                    "uuid": "66c59789-35fe-48ef-aeeb-f1f0c5418c4f"
                 },
                 {
                     "description": "Pad 20 [EPD_VSH1] of J2 on F.Cu",
@@ -2921,7 +2921,7 @@
                         "x": 100.85,
                         "y": 128.15
                     },
-                    "uuid": "31cb0538-3ca4-4526-bfbc-80254c722632"
+                    "uuid": "1be501e7-dde3-489c-890c-0804bd41500a"
                 }
             ],
             "severity": "error",
@@ -2936,7 +2936,7 @@
                         "x": 96.4,
                         "y": 137.775
                     },
-                    "uuid": "f112a35d-00db-49b3-a047-37a932d1de69"
+                    "uuid": "cee9518f-b031-45aa-82e7-6f0fcbb6f6d0"
                 },
                 {
                     "description": "Pad 1 [PREVGH] of D3 on F.Cu",
@@ -2944,7 +2944,7 @@
                         "x": 96.65,
                         "y": 141.0
                     },
-                    "uuid": "b3559bc0-de5e-4b99-a8e0-59c63c145994"
+                    "uuid": "09388d87-b6f1-478f-bae7-55d8b3578915"
                 }
             ],
             "severity": "error",
@@ -2959,7 +2959,7 @@
                         "x": 101.35,
                         "y": 128.15
                     },
-                    "uuid": "cc00d4eb-1247-4f8d-90f2-f1648d43d4d8"
+                    "uuid": "a34049bb-e20e-4039-a5b9-413be528213e"
                 },
                 {
                     "description": "Pad 1 [PREVGH] of C12 on F.Cu",
@@ -2967,7 +2967,7 @@
                         "x": 96.4,
                         "y": 137.775
                     },
-                    "uuid": "f112a35d-00db-49b3-a047-37a932d1de69"
+                    "uuid": "cee9518f-b031-45aa-82e7-6f0fcbb6f6d0"
                 }
             ],
             "severity": "error",
@@ -2982,7 +2982,7 @@
                         "x": 98.5,
                         "y": 137.775
                     },
-                    "uuid": "2086766b-1818-4abc-a6da-33030fcbb67e"
+                    "uuid": "30695020-ff8d-4dbe-99de-b6e15f6ec251"
                 },
                 {
                     "description": "Pad 22 [EPD_VSL] of J2 on F.Cu",
@@ -2990,7 +2990,7 @@
                         "x": 101.85,
                         "y": 128.15
                     },
-                    "uuid": "105953b0-08e0-48e9-a31e-4da53d101d49"
+                    "uuid": "a8e6286d-5ea1-4b9f-a277-c8fef7d92887"
                 }
             ],
             "severity": "error",
@@ -3005,7 +3005,7 @@
                         "x": 100.6,
                         "y": 137.775
                     },
-                    "uuid": "9781b0c7-5417-44b6-8d9c-ec3ff65c1c72"
+                    "uuid": "c4e6cd7e-15c7-4f48-8166-09991852a5fd"
                 },
                 {
                     "description": "Pad 23 [PREVGL] of J2 on F.Cu",
@@ -3013,7 +3013,7 @@
                         "x": 102.35,
                         "y": 128.15
                     },
-                    "uuid": "d4aa831a-5450-4688-98ee-b2661bbf99a6"
+                    "uuid": "cfdd6c91-c35c-45ba-8d23-17fc4a3b010f"
                 }
             ],
             "severity": "error",
@@ -3028,7 +3028,7 @@
                         "x": 87.35,
                         "y": 144.2
                     },
-                    "uuid": "363af89a-2136-46be-9da7-36fa85aef5b3"
+                    "uuid": "0736769a-b0f4-4a98-88a3-cf7c049e4146"
                 },
                 {
                     "description": "Pad 1 [PREVGL] of C14 on F.Cu",
@@ -3036,7 +3036,7 @@
                         "x": 100.6,
                         "y": 137.775
                     },
-                    "uuid": "9781b0c7-5417-44b6-8d9c-ec3ff65c1c72"
+                    "uuid": "c4e6cd7e-15c7-4f48-8166-09991852a5fd"
                 }
             ],
             "severity": "error",
@@ -3051,7 +3051,7 @@
                         "x": 102.7,
                         "y": 137.775
                     },
-                    "uuid": "e8fa7e41-b464-462b-af6c-bbcdac7ae888"
+                    "uuid": "6f912a68-bbe5-4caf-95f2-250aff206638"
                 },
                 {
                     "description": "Pad 24 [EPD_VCOM] of J2 on F.Cu",
@@ -3059,7 +3059,7 @@
                         "x": 102.85,
                         "y": 128.15
                     },
-                    "uuid": "ab54c19d-6597-46c2-b91f-65c43d1f3324"
+                    "uuid": "b83d62e1-0d1d-4f0a-abe5-9659e090e264"
                 }
             ],
             "severity": "error",
@@ -3074,7 +3074,7 @@
                         "x": 93.35,
                         "y": 141.0
                     },
-                    "uuid": "3617c16a-bc46-4ba2-9072-cf3c5e346ebc"
+                    "uuid": "00a70f07-2624-4025-8316-742bb6d369db"
                 },
                 {
                     "description": "Pad 1 [EPD_SW] of C18 on F.Cu",
@@ -3082,7 +3082,7 @@
                         "x": 94.05,
                         "y": 144.6
                     },
-                    "uuid": "b106ee61-a091-41af-96ea-3cda1de5e4e4"
+                    "uuid": "da0cf60c-b0d6-47d1-8862-d32e180a4bdb"
                 }
             ],
             "severity": "error",
@@ -3097,7 +3097,7 @@
                         "x": 103.4,
                         "y": 142.0
                     },
-                    "uuid": "e961e63a-3827-47fd-a221-95f6db2ea795"
+                    "uuid": "81d849c7-c998-437e-9bbc-b53c2be07a68"
                 },
                 {
                     "description": "Pad 3 [EPD_SW] of Q1 on F.Cu",
@@ -3105,7 +3105,7 @@
                         "x": 109.5,
                         "y": 141.0
                     },
-                    "uuid": "5a819fd1-d0a8-4b36-9db3-cb062cb528eb"
+                    "uuid": "6f4f8314-fca5-443a-9c6a-18739748fab1"
                 }
             ],
             "severity": "error",
@@ -3120,7 +3120,7 @@
                         "x": 94.05,
                         "y": 144.6
                     },
-                    "uuid": "b106ee61-a091-41af-96ea-3cda1de5e4e4"
+                    "uuid": "da0cf60c-b0d6-47d1-8862-d32e180a4bdb"
                 },
                 {
                     "description": "Pad 2 [EPD_SW] of L1 on F.Cu",
@@ -3128,7 +3128,7 @@
                         "x": 103.4,
                         "y": 142.0
                     },
-                    "uuid": "e961e63a-3827-47fd-a221-95f6db2ea795"
+                    "uuid": "81d849c7-c998-437e-9bbc-b53c2be07a68"
                 }
             ],
             "severity": "error",
@@ -3143,7 +3143,7 @@
                         "x": 90.65,
                         "y": 141.0
                     },
-                    "uuid": "f7f0728b-6d21-418c-8e72-bb701e1e1ea0"
+                    "uuid": "805694e5-cb9f-4cd3-8ca7-28f181a5a474"
                 },
                 {
                     "description": "Pad 1 [EPD_X] of D2 on F.Cu",
@@ -3151,7 +3151,7 @@
                         "x": 90.65,
                         "y": 144.2
                     },
-                    "uuid": "ea1a697d-490a-41bb-bedf-c94664f61d2f"
+                    "uuid": "8b8153cf-15ee-4a85-9ce2-42998531704e"
                 }
             ],
             "severity": "error",
@@ -3166,7 +3166,7 @@
                         "x": 90.65,
                         "y": 144.2
                     },
-                    "uuid": "ea1a697d-490a-41bb-bedf-c94664f61d2f"
+                    "uuid": "8b8153cf-15ee-4a85-9ce2-42998531704e"
                 },
                 {
                     "description": "Pad 2 [EPD_X] of C18 on F.Cu",
@@ -3174,7 +3174,7 @@
                         "x": 95.95,
                         "y": 144.6
                     },
-                    "uuid": "d4ac2908-37a6-4c26-b08f-a7f36c38933c"
+                    "uuid": "e10d15a2-8aa8-41b4-b207-60610f57394b"
                 }
             ],
             "severity": "error",
@@ -3189,7 +3189,7 @@
                         "x": 124.0,
                         "y": 134.49
                     },
-                    "uuid": "1e0f7080-b81c-42da-8fac-c3234f99d5bf"
+                    "uuid": "81ec7963-1a89-4230-82ce-18cce8031a67"
                 },
                 {
                     "description": "Pad 4 [AMP_SD] of U3 on F.Cu",
@@ -3197,7 +3197,7 @@
                         "x": 126.5625,
                         "y": 133.75
                     },
-                    "uuid": "b56078a7-19ab-42a3-931e-bb7a2b6e44bc"
+                    "uuid": "4098954d-171f-4067-8561-e3fcbdfc202b"
                 }
             ],
             "severity": "error",
@@ -3212,7 +3212,7 @@
                         "x": 127.5,
                         "y": 139.0
                     },
-                    "uuid": "a971be59-35f4-4213-9cbc-486929c1116b"
+                    "uuid": "b4416b4c-c5a4-4747-b3d4-c889f60bdf15"
                 },
                 {
                     "description": "Pad 9 [SPK_P] of U3 on F.Cu",
@@ -3220,7 +3220,7 @@
                         "x": 129.4375,
                         "y": 133.75
                     },
-                    "uuid": "b9c34ac1-6487-4630-963e-9a058a8eac18"
+                    "uuid": "d8e2f12f-172b-4225-a9ec-53c44d6cf7d7"
                 }
             ],
             "severity": "error",
@@ -3235,7 +3235,7 @@
                         "x": 129.4375,
                         "y": 133.25
                     },
-                    "uuid": "dc7e4ea4-062c-4039-a69c-2991850164ea"
+                    "uuid": "347b38d3-c847-4f73-8997-3859b1f58de0"
                 },
                 {
                     "description": "Pad 2 [SPK_N] of LS1 on B.Cu",
@@ -3243,7 +3243,7 @@
                         "x": 152.5,
                         "y": 139.0
                     },
-                    "uuid": "2b713660-47bb-4b50-b87e-7a0835598013"
+                    "uuid": "e8cd7084-40d4-4ce6-9ae9-3f048155c41e"
                 }
             ],
             "severity": "error",
@@ -3258,7 +3258,7 @@
                         "x": 22.85,
                         "y": 127.0
                     },
-                    "uuid": "52250c01-e4d2-4837-bd3a-b7f444bdf22b"
+                    "uuid": "c60d128c-69ae-4117-9ac6-f756e7556a60"
                 },
                 {
                     "description": "Pad 1 [VMID] of D5 on F.Cu",
@@ -3266,7 +3266,7 @@
                         "x": 26.15,
                         "y": 129.6
                     },
-                    "uuid": "162e77f1-0736-40d2-87de-1be567e37894"
+                    "uuid": "eff77ac8-26e5-4df9-86e1-1443d8792e82"
                 }
             ],
             "severity": "error",
@@ -3281,7 +3281,7 @@
                         "x": 5.52,
                         "y": 95.846
                     },
-                    "uuid": "d998a2a4-4fe2-47db-b3c5-14c085a4bce3"
+                    "uuid": "59b57714-8d3f-40c0-b57e-a602fa70d01d"
                 },
                 {
                     "description": "Pad 4 [VLED] of LED6 on F.Cu",
@@ -3289,7 +3289,7 @@
                         "x": 6.915,
                         "y": 93.246
                     },
-                    "uuid": "5d5c7d96-3fc9-4c28-a284-d1ca04a9a8d4"
+                    "uuid": "a87a6e0f-0ec9-4588-bab8-5c8bc725052f"
                 }
             ],
             "severity": "error",
@@ -3304,7 +3304,7 @@
                         "x": 5.52,
                         "y": 109.718
                     },
-                    "uuid": "bf369dd6-c47a-4148-b6c8-cd6276d6572e"
+                    "uuid": "59b005f8-a78d-4da7-bdad-055e8968e090"
                 },
                 {
                     "description": "Pad 4 [VLED] of LED7 on F.Cu",
@@ -3312,7 +3312,7 @@
                         "x": 6.915,
                         "y": 107.118
                     },
-                    "uuid": "6bd868e9-aa73-41df-983a-7733ec189602"
+                    "uuid": "1db3f898-edb0-4858-867d-a4a2ecc711cf"
                 }
             ],
             "severity": "error",
@@ -3327,7 +3327,7 @@
                         "x": 5.52,
                         "y": 54.23
                     },
-                    "uuid": "51ec5945-52a7-4fa1-a067-c131a5fb02ea"
+                    "uuid": "7a2e32e0-1dbe-4836-9e40-52685c98f6cd"
                 },
                 {
                     "description": "Pad 4 [VLED] of LED3 on F.Cu",
@@ -3335,7 +3335,7 @@
                         "x": 6.915,
                         "y": 51.63
                     },
-                    "uuid": "b951248b-cfd8-41ff-9a17-dfa1ebb71b1d"
+                    "uuid": "d507e053-2251-4114-8ff0-cfe5f5ed0871"
                 }
             ],
             "severity": "error",
@@ -3350,7 +3350,7 @@
                         "x": 6.915,
                         "y": 37.758
                     },
-                    "uuid": "4f79e2fd-cdd2-44ef-8527-179bd790d91a"
+                    "uuid": "a865bea2-09eb-4bb8-8465-871b275459b5"
                 },
                 {
                     "description": "Pad 1 [VLED] of C24 on F.Cu",
@@ -3358,7 +3358,7 @@
                         "x": 5.52,
                         "y": 40.358
                     },
-                    "uuid": "a0da8a3e-004d-412d-b575-58d256caba8d"
+                    "uuid": "d58962ad-d6a1-4edf-8002-34091d91256d"
                 }
             ],
             "severity": "error",
@@ -3373,7 +3373,7 @@
                         "x": 5.52,
                         "y": 68.102
                     },
-                    "uuid": "60037db1-5369-44a1-b5de-7895d79a854e"
+                    "uuid": "fca98eca-3bb0-4b89-b558-3e1ef36d4939"
                 },
                 {
                     "description": "Pad 4 [VLED] of LED4 on F.Cu",
@@ -3381,7 +3381,7 @@
                         "x": 6.915,
                         "y": 65.502
                     },
-                    "uuid": "8b635561-da55-483a-927b-b9df809275d5"
+                    "uuid": "532edd0f-a7b8-450e-9378-d1e19d2d5bdd"
                 }
             ],
             "severity": "error",
@@ -3396,7 +3396,7 @@
                         "x": 6.915,
                         "y": 79.374
                     },
-                    "uuid": "896bf287-3f09-453f-9607-f894df78bdf3"
+                    "uuid": "80227739-89de-4922-8051-d4773d843ece"
                 },
                 {
                     "description": "Pad 1 [VLED] of C27 on F.Cu",
@@ -3404,7 +3404,7 @@
                         "x": 5.52,
                         "y": 81.974
                     },
-                    "uuid": "7d61fe88-4176-4d61-868e-be9f06a7eb1f"
+                    "uuid": "66f78e2f-be86-4305-bd4d-becf4261e4b0"
                 }
             ],
             "severity": "error",
@@ -3419,7 +3419,7 @@
                         "x": 6.915,
                         "y": 23.886
                     },
-                    "uuid": "f60e5854-1d66-4ecf-971c-8b053c66ed39"
+                    "uuid": "7dbb7d73-40a0-4609-8777-ffc35360f1b4"
                 },
                 {
                     "description": "Pad 1 [VLED] of C23 on F.Cu",
@@ -3427,7 +3427,7 @@
                         "x": 5.52,
                         "y": 26.486
                     },
-                    "uuid": "a3218409-8c50-4718-b3b7-c760f427f4e4"
+                    "uuid": "2004718f-c259-45b3-948b-2d27ed08550c"
                 }
             ],
             "severity": "error",
@@ -3442,7 +3442,7 @@
                         "x": 5.52,
                         "y": 40.358
                     },
-                    "uuid": "a0da8a3e-004d-412d-b575-58d256caba8d"
+                    "uuid": "d58962ad-d6a1-4edf-8002-34091d91256d"
                 },
                 {
                     "description": "Pad 4 [VLED] of LED3 on F.Cu",
@@ -3450,7 +3450,7 @@
                         "x": 6.915,
                         "y": 51.63
                     },
-                    "uuid": "b951248b-cfd8-41ff-9a17-dfa1ebb71b1d"
+                    "uuid": "d507e053-2251-4114-8ff0-cfe5f5ed0871"
                 }
             ],
             "severity": "error",
@@ -3465,7 +3465,7 @@
                         "x": 6.915,
                         "y": 107.118
                     },
-                    "uuid": "6bd868e9-aa73-41df-983a-7733ec189602"
+                    "uuid": "1db3f898-edb0-4858-867d-a4a2ecc711cf"
                 },
                 {
                     "description": "Pad 1 [VLED] of C28 on F.Cu",
@@ -3473,7 +3473,7 @@
                         "x": 5.52,
                         "y": 95.846
                     },
-                    "uuid": "d998a2a4-4fe2-47db-b3c5-14c085a4bce3"
+                    "uuid": "59b57714-8d3f-40c0-b57e-a602fa70d01d"
                 }
             ],
             "severity": "error",
@@ -3488,7 +3488,7 @@
                         "x": 6.915,
                         "y": 37.758
                     },
-                    "uuid": "4f79e2fd-cdd2-44ef-8527-179bd790d91a"
+                    "uuid": "a865bea2-09eb-4bb8-8465-871b275459b5"
                 },
                 {
                     "description": "Pad 1 [VLED] of C23 on F.Cu",
@@ -3496,7 +3496,7 @@
                         "x": 5.52,
                         "y": 26.486
                     },
-                    "uuid": "a3218409-8c50-4718-b3b7-c760f427f4e4"
+                    "uuid": "2004718f-c259-45b3-948b-2d27ed08550c"
                 }
             ],
             "severity": "error",
@@ -3511,7 +3511,7 @@
                         "x": 5.52,
                         "y": 54.23
                     },
-                    "uuid": "51ec5945-52a7-4fa1-a067-c131a5fb02ea"
+                    "uuid": "7a2e32e0-1dbe-4836-9e40-52685c98f6cd"
                 },
                 {
                     "description": "Pad 4 [VLED] of LED4 on F.Cu",
@@ -3519,7 +3519,7 @@
                         "x": 6.915,
                         "y": 65.502
                     },
-                    "uuid": "8b635561-da55-483a-927b-b9df809275d5"
+                    "uuid": "532edd0f-a7b8-450e-9378-d1e19d2d5bdd"
                 }
             ],
             "severity": "error",
@@ -3534,7 +3534,7 @@
                         "x": 6.915,
                         "y": 93.246
                     },
-                    "uuid": "5d5c7d96-3fc9-4c28-a284-d1ca04a9a8d4"
+                    "uuid": "a87a6e0f-0ec9-4588-bab8-5c8bc725052f"
                 },
                 {
                     "description": "Pad 1 [VLED] of C27 on F.Cu",
@@ -3542,7 +3542,7 @@
                         "x": 5.52,
                         "y": 81.974
                     },
-                    "uuid": "7d61fe88-4176-4d61-868e-be9f06a7eb1f"
+                    "uuid": "66f78e2f-be86-4305-bd4d-becf4261e4b0"
                 }
             ],
             "severity": "error",
@@ -3557,7 +3557,7 @@
                         "x": 6.915,
                         "y": 79.374
                     },
-                    "uuid": "896bf287-3f09-453f-9607-f894df78bdf3"
+                    "uuid": "80227739-89de-4922-8051-d4773d843ece"
                 },
                 {
                     "description": "Pad 1 [VLED] of C26 on F.Cu",
@@ -3565,7 +3565,7 @@
                         "x": 5.52,
                         "y": 68.102
                     },
-                    "uuid": "60037db1-5369-44a1-b5de-7895d79a854e"
+                    "uuid": "fca98eca-3bb0-4b89-b558-3e1ef36d4939"
                 }
             ],
             "severity": "error",
@@ -3580,7 +3580,7 @@
                         "x": 5.52,
                         "y": 109.718
                     },
-                    "uuid": "bf369dd6-c47a-4148-b6c8-cd6276d6572e"
+                    "uuid": "59b005f8-a78d-4da7-bdad-055e8968e090"
                 },
                 {
                     "description": "Pad 2 [VLED] of D5 on F.Cu",
@@ -3588,7 +3588,7 @@
                         "x": 22.85,
                         "y": 129.6
                     },
-                    "uuid": "54db48fa-de51-4863-be4d-27c65465e262"
+                    "uuid": "62079036-384d-45ee-9044-4c3894b87251"
                 }
             ],
             "severity": "error",
@@ -3603,7 +3603,7 @@
                         "x": 6.915,
                         "y": 24.986
                     },
-                    "uuid": "445e96b8-77e6-42ea-9229-b26ef338fa13"
+                    "uuid": "7e0dd3ed-6166-48ca-b68d-3c90e598ab99"
                 },
                 {
                     "description": "Pad 2 [LED_D1] of R9 on F.Cu",
@@ -3611,7 +3611,7 @@
                         "x": 150.0,
                         "y": 132.49
                     },
-                    "uuid": "b04865ad-3de5-4889-866a-7f17285c5fd6"
+                    "uuid": "b498a01e-b4cb-483d-968c-c7c53dbbd615"
                 }
             ],
             "severity": "error",
@@ -3626,7 +3626,7 @@
                         "x": 5.085,
                         "y": 23.886
                     },
-                    "uuid": "20153b59-812f-4f20-9c1d-28f0f68a6c61"
+                    "uuid": "cdacdd33-213e-4764-ae98-d2cd4930b76f"
                 },
                 {
                     "description": "Pad 3 [LED_D2] of LED2 on F.Cu",
@@ -3634,7 +3634,7 @@
                         "x": 6.915,
                         "y": 38.858
                     },
-                    "uuid": "c79b3887-f31c-41e0-a46c-1e2374973fb0"
+                    "uuid": "1cbe5bf7-f186-400d-9575-990fe1fb8e7f"
                 }
             ],
             "severity": "error",
@@ -3649,7 +3649,7 @@
                         "x": 5.085,
                         "y": 37.758
                     },
-                    "uuid": "37396406-b8e3-4dc4-896c-8e16e274fe55"
+                    "uuid": "214e380c-b2ff-4054-9a4d-506bc66e9822"
                 },
                 {
                     "description": "Pad 3 [LED_D3] of LED3 on F.Cu",
@@ -3657,7 +3657,7 @@
                         "x": 6.915,
                         "y": 52.73
                     },
-                    "uuid": "7960ffb5-07df-45e4-b85f-8a836387cd8b"
+                    "uuid": "1ade783f-bcf4-428d-8294-c5e0a94ed9de"
                 }
             ],
             "severity": "error",
@@ -3672,7 +3672,7 @@
                         "x": 5.085,
                         "y": 51.63
                     },
-                    "uuid": "a35280f7-0bfe-4655-b762-e1d02cc312d2"
+                    "uuid": "2265a7eb-7edf-4acb-9d43-06c95c74163c"
                 },
                 {
                     "description": "Pad 3 [LED_D4] of LED4 on F.Cu",
@@ -3680,7 +3680,7 @@
                         "x": 6.915,
                         "y": 66.602
                     },
-                    "uuid": "ddfc07df-0232-4a28-a5de-1fae162e63cc"
+                    "uuid": "74cc56d8-4802-40fb-8eda-ccbd24a558d6"
                 }
             ],
             "severity": "error",
@@ -3695,7 +3695,7 @@
                         "x": 5.085,
                         "y": 65.502
                     },
-                    "uuid": "c7b3f7a1-9141-4eb6-8ed4-517f464d198f"
+                    "uuid": "d5866e3a-5cfa-49e8-8e6a-9c0aab15e299"
                 },
                 {
                     "description": "Pad 3 [LED_D5] of LED5 on F.Cu",
@@ -3703,7 +3703,7 @@
                         "x": 6.915,
                         "y": 80.474
                     },
-                    "uuid": "6b4bbbfd-92f6-4655-9700-82cf02eb4144"
+                    "uuid": "33a79be1-feec-48b2-9503-a42f78356e38"
                 }
             ],
             "severity": "error",
@@ -3718,7 +3718,7 @@
                         "x": 5.085,
                         "y": 79.374
                     },
-                    "uuid": "7edd3fa9-f861-44fc-b8f3-9fefbe02562c"
+                    "uuid": "a56ecf4f-b648-40f6-bde8-3b8b21792ef2"
                 },
                 {
                     "description": "Pad 3 [LED_D6] of LED6 on F.Cu",
@@ -3726,7 +3726,7 @@
                         "x": 6.915,
                         "y": 94.346
                     },
-                    "uuid": "5b43ef92-d085-42a2-a1d4-d5d4d7eb1d4a"
+                    "uuid": "c88d4b1c-219b-48bb-b16c-557437a09b01"
                 }
             ],
             "severity": "error",
@@ -3741,7 +3741,7 @@
                         "x": 5.085,
                         "y": 93.246
                     },
-                    "uuid": "9e1a52bd-664a-474f-b866-b46da90ecefd"
+                    "uuid": "04be4eb0-2e3b-4955-8bae-44d23681207f"
                 },
                 {
                     "description": "Pad 3 [LED_D7] of LED7 on F.Cu",
@@ -3749,7 +3749,7 @@
                         "x": 6.915,
                         "y": 108.218
                     },
-                    "uuid": "143eefbb-ef14-43e5-bcf6-d1af63c65991"
+                    "uuid": "7b179efb-ab00-45a1-b4e6-eb4c089e6244"
                 }
             ],
             "severity": "error",
@@ -3766,7 +3766,7 @@
                         "x": 187.0,
                         "y": 156.0
                     },
-                    "uuid": "a43eb227-9b45-47e6-9ef8-505e58070fcc"
+                    "uuid": "4a982a99-3dd5-4e44-997e-6c6200629849"
                 },
                 {
                     "description": "Segment on F.Silkscreen",
@@ -3774,7 +3774,7 @@
                         "x": 57.3,
                         "y": 154.4
                     },
-                    "uuid": "9a10830a-7fcd-46e7-925a-76a5b59ad9ed"
+                    "uuid": "50cbc0bb-0269-43e8-a453-736131112555"
                 }
             ],
             "severity": "warning",
@@ -3789,7 +3789,7 @@
                         "x": 187.0,
                         "y": 156.0
                     },
-                    "uuid": "a43eb227-9b45-47e6-9ef8-505e58070fcc"
+                    "uuid": "4a982a99-3dd5-4e44-997e-6c6200629849"
                 },
                 {
                     "description": "Segment on F.Silkscreen",
@@ -3797,101 +3797,11 @@
                         "x": 66.7,
                         "y": 154.4
                     },
-                    "uuid": "6978fe1a-2abd-42b6-8895-c688d68953d8"
+                    "uuid": "4d81692c-35dd-43e9-b029-3df2579f44ab"
                 }
             ],
             "severity": "warning",
             "type": "silk_edge_clearance"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C23'",
-                    "pos": {
-                        "x": 6.0,
-                        "y": 25.326
-                    },
-                    "uuid": "3e22231a-4480-4443-9018-80a9707903bd"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C26'",
-                    "pos": {
-                        "x": 6.0,
-                        "y": 66.942
-                    },
-                    "uuid": "236bdef4-3f5e-4636-9e7c-648586d16ebe"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Rectangle on F.Silkscreen",
-                    "pos": {
-                        "x": 8.9,
-                        "y": 131.9
-                    },
-                    "uuid": "b5c5321f-4088-44d1-b058-da722a8eab2a"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C24'",
-                    "pos": {
-                        "x": 6.0,
-                        "y": 39.198
-                    },
-                    "uuid": "b8d73652-69fb-412d-bd2c-0324d6f71067"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C16'",
-                    "pos": {
-                        "x": 103.37,
-                        "y": 137.0
-                    },
-                    "uuid": "38c67c81-9b5b-456b-bb89-4429c03333a6"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Rectangle on F.Silkscreen",
-                    "pos": {
-                        "x": 27.9,
-                        "y": 131.9
-                    },
-                    "uuid": "1889cee4-4af3-4bf4-be36-139c1f4bd631"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
         },
         {
             "description": "Silkscreen clipped by solder mask",
@@ -3902,97 +3812,7 @@
                         "x": 99.17,
                         "y": 137.0
                     },
-                    "uuid": "8313743b-acc8-4aa4-babf-719ce607a36b"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C25'",
-                    "pos": {
-                        "x": 6.0,
-                        "y": 53.07
-                    },
-                    "uuid": "05da8feb-cb83-4d79-8c62-85344ff8ede2"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C10'",
-                    "pos": {
-                        "x": 90.77,
-                        "y": 137.0
-                    },
-                    "uuid": "aca5dee6-65b8-4117-bf0c-850fdf0ad4c1"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C13'",
-                    "pos": {
-                        "x": 97.07,
-                        "y": 137.0
-                    },
-                    "uuid": "b954b7d6-4a3a-41d9-bbef-b49ac9a359e7"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C11'",
-                    "pos": {
-                        "x": 92.87,
-                        "y": 137.0
-                    },
-                    "uuid": "020fb83c-95af-448d-85eb-1e880cd36bfc"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C29'",
-                    "pos": {
-                        "x": 6.0,
-                        "y": 108.558
-                    },
-                    "uuid": "fd85e7f9-01c7-49d6-8788-a103f24da91c"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Reference 'C12'",
-                    "pos": {
-                        "x": 94.97,
-                        "y": 137.0
-                    },
-                    "uuid": "cd200b38-3820-45d8-a5fd-c62533366498"
+                    "uuid": "9249e3e0-ebda-4e17-8569-a541f0b4982a"
                 }
             ],
             "severity": "warning",
@@ -4007,7 +3827,7 @@
                         "x": 101.27,
                         "y": 137.0
                     },
-                    "uuid": "8d0b2fe5-a5c4-445d-827c-c0b80ac3bebd"
+                    "uuid": "bc12c85a-53e0-4370-98f3-799fcd2a7767"
                 }
             ],
             "severity": "warning",
@@ -4017,12 +3837,27 @@
             "description": "Silkscreen clipped by solder mask",
             "items": [
                 {
-                    "description": "Reference 'C27'",
+                    "description": "Reference 'C23'",
                     "pos": {
                         "x": 6.0,
-                        "y": 80.814
+                        "y": 25.326
                     },
-                    "uuid": "4c0b7462-6855-48bd-8f0a-9663036b5ff1"
+                    "uuid": "1ad36f0f-1ac8-4d7d-975f-f9d7f460330c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C25'",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 53.07
+                    },
+                    "uuid": "b93723a9-344a-470d-bc1c-ff16586c9c21"
                 }
             ],
             "severity": "warning",
@@ -4037,7 +3872,7 @@
                         "x": 88.67,
                         "y": 137.0
                     },
-                    "uuid": "0aa6186d-38c1-4da8-b29d-b44589c6e81e"
+                    "uuid": "81377534-3a64-48c4-aece-1cd9102b76f4"
                 }
             ],
             "severity": "warning",
@@ -4052,7 +3887,172 @@
                         "x": 6.0,
                         "y": 94.686
                     },
-                    "uuid": "06a3a753-967d-471a-a0e9-7914fa8e6484"
+                    "uuid": "11e46513-061d-49c8-9f86-105f9189fb55"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C11'",
+                    "pos": {
+                        "x": 92.87,
+                        "y": 137.0
+                    },
+                    "uuid": "9ba21a40-0ed3-4683-b36d-c55c096d3650"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C12'",
+                    "pos": {
+                        "x": 94.97,
+                        "y": 137.0
+                    },
+                    "uuid": "0132b9c8-1791-4745-82ed-3c68a9197138"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C27'",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 80.814
+                    },
+                    "uuid": "72147a87-0bfe-49b0-a3b6-93d0f666b9d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 27.9,
+                        "y": 131.9
+                    },
+                    "uuid": "7b5e41f8-bc25-4253-917f-7b94091f7e07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C10'",
+                    "pos": {
+                        "x": 90.77,
+                        "y": 137.0
+                    },
+                    "uuid": "ba9977bf-2b3f-43cc-b960-fabac8758fb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C29'",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 108.558
+                    },
+                    "uuid": "331c057c-6db3-4571-a52d-3603881cd615"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C26'",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 66.942
+                    },
+                    "uuid": "5fef96e4-2c1d-43c1-90b3-c0cf68ac2073"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C13'",
+                    "pos": {
+                        "x": 97.07,
+                        "y": 137.0
+                    },
+                    "uuid": "ec69900a-cba3-4798-ba4b-25f62fdf05c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C24'",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 39.198
+                    },
+                    "uuid": "1d8a3ba6-e4ee-4302-bf6b-8c1989627f66"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'C16'",
+                    "pos": {
+                        "x": 103.37,
+                        "y": 137.0
+                    },
+                    "uuid": "2cdbef34-e9a5-4a10-9829-a54400c0fcb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle on F.Silkscreen",
+                    "pos": {
+                        "x": 8.9,
+                        "y": 131.9
+                    },
+                    "uuid": "ad72b34e-8921-4edb-a7f6-542a707ce426"
                 }
             ],
             "severity": "warning",

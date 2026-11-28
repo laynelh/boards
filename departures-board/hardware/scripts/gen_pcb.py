@@ -433,6 +433,7 @@ def fit_check(b, design):
     hmax = BJ["stack"]["part_height_max"]
     cats = {p["ref"]: p["cat"] for p in design.PARTS}
     lines, bad = [], 0
+    boxes = []
     for fp in b.GetFootprints():
         ref = fp.GetReference()
         if ref not in cats or fp.IsFlipped():
@@ -441,6 +442,8 @@ def fit_check(b, design):
         bb = cy.BBox() if cy.OutlineCount() else fp.GetBoundingBox(False, False)
         x0, y0, x1, y1 = (pcbnew.ToMM(v) for v in (bb.GetLeft(), bb.GetTop(), bb.GetRight(), bb.GetBottom()))
         if cats[ref] == "SW":
+            boxes.append(dict(ref=ref, cat="SW", x0=pcbnew.ToMM(fp.GetPosition().x) - 6, y0=pcbnew.ToMM(fp.GetPosition().y) - 6,
+                              x1=pcbnew.ToMM(fp.GetPosition().x) + 6, y1=pcbnew.ToMM(fp.GetPosition().y) + 6, h=7.5))
             lines.append(f"  {ref:6} through the bezel (12.6 mm square hole)")
             continue
         if cats[ref] == "ESP32":   # module courtyard includes the antenna clearance area; check the body
@@ -451,10 +454,12 @@ def fit_check(b, design):
                 far = max(math.hypot(px - hx, py - hy) for px in (x0, x1) for py in (y0, y1))
                 inside |= far <= hr
         h = HEIGHTS.get(cats[ref], 0)
+        boxes.append(dict(ref=ref, cat=cats[ref], x0=round(x0, 3), y0=round(y0, 3), x1=round(x1, 3), y1=round(y1, 3), h=h))
         ok = inside and h <= hmax
         bad += not ok
         lines.append(f"  {ref:6} {'OK ' if ok else 'BAD'} courtyard ({x0:6.2f},{y0:6.2f})-({x1:6.2f},{y1:6.2f})  h={h:.2f}"
                      + ("" if inside else "  <-- under a spacer") + ("" if h <= hmax else f"  <-- taller than {hmax}"))
+    json.dump(sorted(boxes, key=lambda b_: b_["ref"]), open(os.path.join(HW, "main", "part_boxes.json"), "w"), indent=1)
     head = f"Mechanical fit check (rear spacer openings, height budget {hmax} mm): {bad} problem(s)\n"
     return head + "\n".join(sorted(lines)) + "\n"
 
@@ -515,7 +520,7 @@ def back_silk(b):
             name = "BOOT" if fp.GetReference() == "TP1" else "RESET"
             text(b, name, pcbnew.ToMM(pos.x), pcbnew.ToMM(pos.y) - 2.4, 1.0, L)
     tp = BJ["main"]["back_side"]
-    t("short BOOT while plugging in = bootloader;  short RESET = restart", W - 153, 146.0, 1.0, justify="left")
+    t("short BOOT while plugging in = bootloader;  short RESET = restart", 34, 151.6, 1.0, justify="left")
     # title block
     box(W - 115, 128, W - 70, 141)
     t("FAMILY DEPARTURES BOARD", W - 92.5, 131.5, 1.5, bold=True)

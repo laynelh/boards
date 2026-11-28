@@ -1,31 +1,4 @@
 {
-  "bezel": {
-    "errors": 0,
-    "warnings": 0,
-    "unconnected": 0,
-    "parity": 0,
-    "error_types": [],
-    "warning_types": [],
-    "gerbers": true
-  },
-  "spacer": {
-    "errors": 0,
-    "warnings": 0,
-    "unconnected": 0,
-    "parity": 0,
-    "error_types": [],
-    "warning_types": [],
-    "gerbers": true
-  },
-  "spacer_rear": {
-    "errors": 0,
-    "warnings": 0,
-    "unconnected": 0,
-    "parity": 0,
-    "error_types": [],
-    "warning_types": [],
-    "gerbers": true
-  },
   "main": {
     "errors": 0,
     "warnings": 19,
