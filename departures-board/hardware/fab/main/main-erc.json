@@ -1,0 +1,1441 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T23:29:11+0000",
+    "kicad_version": "8.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/6b7f368f-9a7f-593e-9ae8-25c661c7e9a9",
+            "violations": [
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C27 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 3.8354,
+                                "y": 3.3147
+                            },
+                            "uuid": "d962b8f5-ba7e-5634-9ee4-93c4ae37018a"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C25 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.4704,
+                                "y": 2.9591
+                            },
+                            "uuid": "7b252c35-d60c-544c-b89a-cd0539dd51bd"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED3 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 4.1656,
+                                "y": 3.0226
+                            },
+                            "uuid": "6fb63907-9101-5dfe-a169-ec7149ff9d96"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C28 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.4704,
+                                "y": 3.3147
+                            },
+                            "uuid": "8b4a53b3-3638-50ed-b6ca-e2e52640e8be"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED6 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 4.1656,
+                                "y": 3.4036
+                            },
+                            "uuid": "333709bb-bd30-5366-bec1-f4151a1719ee"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED7 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 4.8006,
+                                "y": 3.4036
+                            },
+                            "uuid": "9b97e422-c9c4-54d3-9d0a-578bdcda8937"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW2 Pin 2 [2, Passive, Line]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 2.3876
+                            },
+                            "uuid": "0c96f74a-250b-5fbe-a5d2-5bc433fedd8b"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C23 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.1816,
+                                "y": 2.5273
+                            },
+                            "uuid": "1d736392-d328-5c4e-8fcb-736180493368"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C26 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.1308,
+                                "y": 2.9591
+                            },
+                            "uuid": "7d81c68e-e891-5fae-8d05-c95cc1353907"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C29 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.1308,
+                                "y": 3.3147
+                            },
+                            "uuid": "ca3bed5e-110a-5883-9ce1-aa6743e8418a"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 4.8768,
+                                "y": 2.5908
+                            },
+                            "uuid": "327bac0b-6ae3-5d70-96db-d0174af964e9"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C24 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 3.8354,
+                                "y": 2.9591
+                            },
+                            "uuid": "9267008e-1869-58bd-b187-636c8fe4ce37"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED2 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 5.5118,
+                                "y": 2.5908
+                            },
+                            "uuid": "25475e8c-2f9c-5c97-afdd-24a50b5b0f70"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED5 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 5.4356,
+                                "y": 3.0226
+                            },
+                            "uuid": "51b3072b-fbb2-51c1-b2fe-46d934cc2ef5"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED4 Pin 2 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 4.8006,
+                                "y": 3.0226
+                            },
+                            "uuid": "b0d24576-07ec-55cc-b46c-aed5b0fa69d7"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol R6 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.5974,
+                                "y": 1.4605
+                            },
+                            "uuid": "763059a0-2f02-5acc-ba60-f8042856c85d"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C17 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 3.8354,
+                                "y": 1.4097
+                            },
+                            "uuid": "41e5cdb4-933a-5915-b7fb-822412f93056"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol R5 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.4196,
+                                "y": 1.4605
+                            },
+                            "uuid": "6cd35edb-02e1-5bd4-b04a-b2a4785d7915"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 8 [Pin_8, Passive, Line]",
+                            "pos": {
+                                "x": 3.937,
+                                "y": 0.6858
+                            },
+                            "uuid": "676ccbc7-f49e-5401-bd9f-1093c26365e1"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C7 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 0.5715
+                            },
+                            "uuid": "dc5b4717-76d7-5a81-b5b5-8bc14f2b536f"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 17 [Pin_17, Passive, Line]",
+                            "pos": {
+                                "x": 3.937,
+                                "y": 0.9144
+                            },
+                            "uuid": "6c0f1e29-4d8f-5cba-bedd-1dd065254696"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin MP [MountPin, Passive, Line]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 1.143
+                            },
+                            "uuid": "2b25df92-1f8a-56a5-af64-056b8ccb2bde"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C8 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.2418,
+                                "y": 0.6223
+                            },
+                            "uuid": "15f8e2e1-5a1d-5c1f-98d3-d59f5dab08ff"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C15 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.4356,
+                                "y": 0.6223
+                            },
+                            "uuid": "9631def4-2696-5abf-abb7-c438455f0af0"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C16 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.6134,
+                                "y": 0.5969
+                            },
+                            "uuid": "73eb56a2-efff-5a65-8000-db754e13b591"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C11 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 0.6223
+                            },
+                            "uuid": "b02f71e1-0cf8-5ba0-a0c0-ce95ae1f9f40"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C12 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.9276,
+                                "y": 0.5969
+                            },
+                            "uuid": "c98a31fe-0a96-5ac9-bc4d-023bbf5ef834"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol D1 Pin 2 [A, Passive, Line]",
+                            "pos": {
+                                "x": 5.4737,
+                                "y": 1.2954
+                            },
+                            "uuid": "f168a8de-f0cd-5d17-b41d-ce7935db704e"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C13 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.1054,
+                                "y": 0.6223
+                            },
+                            "uuid": "67c963d8-487d-53f1-addc-cd3a9caa1802"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C14 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 5.2578,
+                                "y": 0.5969
+                            },
+                            "uuid": "3b5153c8-6e75-5917-b61b-abee77e424b6"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C9 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.4196,
+                                "y": 0.6223
+                            },
+                            "uuid": "1ea2e944-af58-57dd-be03-6dc40d70c01c"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C10 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 4.5974,
+                                "y": 0.6223
+                            },
+                            "uuid": "9669e77f-724f-579f-bf50-a3d0b7b17865"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 Pin 2 [Pin_2, Passive, Line]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 1.27
+                            },
+                            "uuid": "502c066c-4cc5-5715-930b-1607b944c333"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C5 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 0.5969
+                            },
+                            "uuid": "9184bc19-ac23-5058-b7bb-8a736bed5c22"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C6 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 0.5969
+                            },
+                            "uuid": "a300c19f-019d-5076-8c45-edc4ffd15c41"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 Pin 2 [Pin_2, Passive, Line]",
+                            "pos": {
+                                "x": 2.3368,
+                                "y": 1.27
+                            },
+                            "uuid": "7e67b7b7-7e0e-59d0-a12f-3f2b135b8ee4"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.0668
+                            },
+                            "uuid": "d7d9f200-5619-5701-8f8c-7c248c1228c4"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Hidden pin 40 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.0668
+                            },
+                            "uuid": "cdb2d4a8-f4dd-5265-9d25-8700a9fe672f"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Hidden pin 41 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.0668
+                            },
+                            "uuid": "88361fc7-277a-5418-8db0-e2bb77eef755"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.5334,
+                                "y": 1.1684
+                            },
+                            "uuid": "b5f3f690-3aa6-5fc8-972a-022768224012"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power output and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG02 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.9558
+                            },
+                            "uuid": "017717cd-d2fb-59b2-9b35-1422ccc5dac7"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C3 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.8382,
+                                "y": 1.1557
+                            },
+                            "uuid": "e9d3e24d-df94-5d72-af7a-57959092a4e2"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C4 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.1557
+                            },
+                            "uuid": "dacc30fa-a2dd-51ac-8dc5-d2fcf9660839"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C2 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.2286,
+                                "y": 1.1557
+                            },
+                            "uuid": "4900d9d0-206b-519f-847c-1a86fd9039d3"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        },
+                        {
+                            "description": "Symbol U4 Pin 2 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 1.2446,
+                                "y": 0.635
+                            },
+                            "uuid": "a6c9ee9a-6dda-53ec-84a9-d5d7c54f9452"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C19 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 2.5019
+                            },
+                            "uuid": "6baf1ee6-faeb-5335-9bb2-359a327c3f1c"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C20 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.0414,
+                                "y": 2.5019
+                            },
+                            "uuid": "daa81a92-e25c-5a38-9e22-80ccfdecbc31"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Power input and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 3 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.4318,
+                                "y": 2.6924
+                            },
+                            "uuid": "ecb91cdb-3eac-58b7-8479-98647de60dd2"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Hidden pin 11 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.4318,
+                                "y": 2.6924
+                            },
+                            "uuid": "130e0ded-f9f9-53ee-8c8f-c7408c723523"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Hidden pin 15 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.4318,
+                                "y": 2.6924
+                            },
+                            "uuid": "1cf0523f-6b67-57d2-881b-6cdd6496ba58"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol R1 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.5715
+                            },
+                            "uuid": "0e7b8580-1564-5007-bf31-ee9baeda0e67"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C1 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.5715
+                            },
+                            "uuid": "17009455-3e75-5bdd-b22c-df1b41e359c6"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol R2 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.5715
+                            },
+                            "uuid": "829533e3-cd3f-568b-a3c2-a3fc0f668ae5"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin A1 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.889
+                            },
+                            "uuid": "e1685954-b934-57b8-a196-ff3dd4238c4b"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Hidden pin A12 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.889
+                            },
+                            "uuid": "42d217db-2a9d-575c-b61a-a2311ed014d3"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Hidden pin B1 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.889
+                            },
+                            "uuid": "91d2cf99-73c4-5134-bc5e-edf17c1cd9aa"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Hidden pin B12 [GND, Passive, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.889
+                            },
+                            "uuid": "9ce5dd5e-524b-5161-9747-41a6f689b9bb"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin S1 [SHIELD, Passive, Line]",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.889
+                            },
+                            "uuid": "0ebfa0ac-e89e-58bb-9d88-eb4ee0cdb3b1"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol R8 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.4384,
+                                "y": 2.5273
+                            },
+                            "uuid": "13d9c58b-371e-5312-a71b-9174a17dd988"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 Pin 2 [2, Passive, Line]",
+                            "pos": {
+                                "x": 2.7686,
+                                "y": 2.3876
+                            },
+                            "uuid": "f400a755-5b38-50ad-8dba-6939e7a478af"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C22 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.8575
+                            },
+                            "uuid": "7d2cbc72-345a-59da-b11d-57c5aec99ec0"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Passive and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol C21 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 2.5273
+                            },
+                            "uuid": "c89739bb-3b62-5ee3-9954-295f87556f23"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 17 [PAD, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 2.6924
+                            },
+                            "uuid": "69321507-1293-5a89-a4df-d7f76caa7150"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        }
+    ],
+    "source": "main.kicad_sch"
+}

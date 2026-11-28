@@ -1,0 +1,13 @@
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+_autosave-*
+# build
+.pio/
+__pycache__/
+*.pyc
+**/include/secrets.h
+build/
+departures-board/hardware/fab/*/gerbers/
